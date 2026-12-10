@@ -1,0 +1,15 @@
+node_modules
+dist
+coverage
+playwright-report
+test-results
+.DS_Store
+*.log
+.wrangler
+
+# fotos brutas (fontes locais; o jogo usa só os .webp em fotos/recortes)
+fotos-jogadores/
+apps/web/public/fotos/*.jpg
+apps/web/public/fotos/*.png
+apps/web/public/fotos/*.jpeg
+apps/web/public/fotos/recortes/*.png

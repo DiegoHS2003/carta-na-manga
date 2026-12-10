@@ -1,0 +1,6992 @@
+{
+ "FLA-leo-ortiz": {
+  "arquivo": "FLA-leo-ortiz.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-leo-ortiz.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 145,
+   "avisos": []
+  }
+ },
+ "FLA-leo-pereira": {
+  "arquivo": "FLA-leo-pereira.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-leo-pereira.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 141,
+   "avisos": []
+  }
+ },
+ "FLA-danilo": {
+  "arquivo": "FLA-danilo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-danilo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.09,
+   "rosto_px": 156,
+   "avisos": []
+  }
+ },
+ "FLA-jorginho": {
+  "arquivo": "FLA-jorginho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-jorginho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 162,
+   "avisos": []
+  }
+ },
+ "FLA-arrascaeta": {
+  "arquivo": "FLA-arrascaeta.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-arrascaeta.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 85,
+   "avisos": []
+  }
+ },
+ "FLA-de-la-cruz": {
+  "arquivo": "FLA-de-la-cruz.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-de-la-cruz.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 249,
+   "avisos": []
+  }
+ },
+ "FLA-saul": {
+  "arquivo": "FLA-saul.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-saul.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 172,
+   "avisos": []
+  }
+ },
+ "FLA-allan": {
+  "arquivo": "FLA-allan.jpg",
+  "pagina": "Allan Marques Loureiro",
+  "autor": "Palácio do Planalto",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2019_Final_da_Copa_Am%C3%A9rica_2019_-_48226559171_(Allan_Marques_Loureiro)_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/FLA-allan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.35,
+   "rosto_px": 57,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "FLA-pedro": {
+  "arquivo": "FLA-pedro.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-pedro.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 166,
+   "avisos": []
+  }
+ },
+ "FLA-bruno-henrique": {
+  "arquivo": "FLA-bruno-henrique.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-bruno-henrique.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 149,
+   "avisos": []
+  }
+ },
+ "FLA-luiz-araujo": {
+  "arquivo": "FLA-luiz-araujo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-luiz-araujo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 160,
+   "avisos": []
+  }
+ },
+ "FLA-plata": {
+  "arquivo": "FLA-plata.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-plata.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 154,
+   "avisos": []
+  }
+ },
+ "FLA-samuel-lino": {
+  "arquivo": "FLA-samuel-lino.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-samuel-lino.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 169,
+   "avisos": []
+  }
+ },
+ "PAL-weverton": {
+  "arquivo": "PAL-weverton.jpg",
+  "pagina": "Weverton",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Weverton_Brazil_V_Morocco_13_June_2026-67_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/PAL-weverton.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.12,
+   "rosto_px": 100,
+   "avisos": []
+  }
+ },
+ "PAL-carlos-miguel": {
+  "arquivo": "PAL-carlos-miguel.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-carlos-miguel.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 161,
+   "avisos": []
+  }
+ },
+ "PAL-giay": {
+  "arquivo": "PAL-giay.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-giay.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 174,
+   "avisos": []
+  }
+ },
+ "PAL-piquerez": {
+  "arquivo": "PAL-piquerez.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-piquerez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 153,
+   "avisos": []
+  }
+ },
+ "PAL-khellven": {
+  "arquivo": "PAL-khellven.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-khellven.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 162,
+   "avisos": []
+  }
+ },
+ "PAL-gustavo-gomez": {
+  "arquivo": "PAL-gustavo-gomez.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-gustavo-gomez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 136,
+   "avisos": []
+  }
+ },
+ "PAL-murilo": {
+  "arquivo": "PAL-murilo.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-murilo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 100,
+   "avisos": []
+  }
+ },
+ "PAL-bruno-fuchs": {
+  "arquivo": "PAL-bruno-fuchs.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-bruno-fuchs.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 201,
+   "avisos": []
+  }
+ },
+ "PAL-micael": {
+  "arquivo": "PAL-micael.jpg",
+  "pagina": "Micael (futebolista)",
+  "autor": "NullReason",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Micael-palmeiras-juventude-out2025-2.jpg",
+  "verificada": true,
+  "recorte": "recortes/PAL-micael.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.48,
+   "rosto_px": 153,
+   "avisos": []
+  }
+ },
+ "PAL-anibal-moreno": {
+  "arquivo": "PAL-anibal-moreno.jpg",
+  "pagina": "Aníbal Moreno",
+  "autor": "NullReason",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Anibal-Moreno-Palmeiras-Liverpool-abr24-2.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/PAL-anibal-moreno.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.13,
+   "rosto_px": 127,
+   "avisos": []
+  }
+ },
+ "PAL-raphael-veiga": {
+  "arquivo": "PAL-raphael-veiga.jpg",
+  "pagina": "Raphael Veiga",
+  "autor": "NullReason",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Raphael-Veiga-Palmeiras-Criciuma-sep24_(cropped)-2.jpg",
+  "verificada": true,
+  "recorte": "recortes/PAL-raphael-veiga.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.84,
+   "rosto_px": 66,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "PAL-mauricio": {
+  "arquivo": "PAL-mauricio.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-mauricio.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 145,
+   "avisos": []
+  }
+ },
+ "PAL-lucas-evangelista": {
+  "arquivo": "PAL-lucas-evangelista.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-lucas-evangelista.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 169,
+   "avisos": []
+  }
+ },
+ "PAL-andreas-pereira": {
+  "arquivo": "PAL-andreas-pereira.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-andreas-pereira.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 167,
+   "avisos": []
+  }
+ },
+ "PAL-vitor-roque": {
+  "arquivo": "PAL-vitor-roque.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-vitor-roque.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.11,
+   "rosto_px": 180,
+   "avisos": []
+  }
+ },
+ "PAL-flaco-lopez": {
+  "arquivo": "PAL-flaco-lopez.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-flaco-lopez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 148,
+   "avisos": []
+  }
+ },
+ "PAL-facundo-torres": {
+  "arquivo": "PAL-facundo-torres.jpg",
+  "pagina": "Facundo Torres",
+  "autor": "NullReason",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Facundo-torres-palmeiras-sport-ago-25_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/PAL-facundo-torres.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 20,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-angileri": {
+  "arquivo": "COR-angileri.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-angileri.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 73,
+   "avisos": []
+  }
+ },
+ "COR-matheus-bidu": {
+  "arquivo": "COR-matheus-bidu.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-matheus-bidu.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-andre-ramalho": {
+  "arquivo": "COR-andre-ramalho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-andre-ramalho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 66,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-gustavo-henrique": {
+  "arquivo": "COR-gustavo-henrique.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-gustavo-henrique.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.11,
+   "rosto_px": 155,
+   "avisos": []
+  }
+ },
+ "COR-felix-torres": {
+  "arquivo": "COR-felix-torres.jpg",
+  "pagina": "Félix Torres",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Felix_Torres_Cote_D%27Ivoire_v_Ecuador_14_June_2026-75.jpg",
+  "verificada": true,
+  "recorte": "recortes/COR-felix-torres.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.69,
+   "rosto_px": 216,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "COR-rodrigo-garro": {
+  "arquivo": "COR-rodrigo-garro.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-rodrigo-garro.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 168,
+   "avisos": []
+  }
+ },
+ "COR-breno-bidon": {
+  "arquivo": "COR-breno-bidon.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-breno-bidon.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.14,
+   "rosto_px": 127,
+   "avisos": []
+  }
+ },
+ "COR-raniele": {
+  "arquivo": "COR-raniele.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-raniele.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 67,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-jose-martinez": {
+  "arquivo": "COR-jose-martinez.jpg",
+  "pagina": "Carlos Tévez",
+  "autor": "Agencia de Noticias ANDES",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:InddelVal-Boca_(4).jpg",
+  "verificada": true,
+  "recorte": "recortes/COR-jose-martinez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.33,
+   "rosto_px": 172,
+   "avisos": []
+  }
+ },
+ "COR-andre-carrillo": {
+  "arquivo": "COR-andre-carrillo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-andre-carrillo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 167,
+   "avisos": []
+  }
+ },
+ "COR-yuri-alberto": {
+  "arquivo": "COR-yuri-alberto.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-yuri-alberto.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-romero": {
+  "arquivo": "COR-romero.jpg",
+  "pagina": "Ángel Romero (futebolista)",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "PDM-owner",
+  "fonte": "https://commons.wikimedia.org/wiki/File:%C3%81ngel_Romero_-_Sulamericana_CUP_2023_Semifinal_-_Corinthians_x_Fortaleza-CE_(53554974439)_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/COR-romero.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.18,
+   "rosto_px": 61,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAO-rafael": {
+  "arquivo": "SAO-rafael.jpg",
+  "pagina": "Rafael Cabral",
+  "autor": "Ludovic Péron",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Naples_vs_Barcelone_-_Gen%C3%A8ve_-_aout_2014_-_Rafael_Cabral.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-rafael.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 115,
+   "avisos": []
+  }
+ },
+ "SAO-jandrei": {
+  "arquivo": "SAO-jandrei.jpg",
+  "pagina": "Jandrei",
+  "autor": "https://www.flickr.com/photos/soccerdigital/52092882580",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:JANDREI_-_S%C3%A9rie_A_-_CORINTHIANS_0_X_0_S%C3%83O_PAULO_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-jandrei.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.44,
+   "rosto_px": 51,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAO-wendell": {
+  "arquivo": "SAO-wendell.jpg",
+  "pagina": "Carlos Augusto (futebolista)",
+  "autor": "Werner100359",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Inter_Mailand_(UEFA_Championsleague_2023-11-08)_15.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-wendell.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.72,
+   "rosto_px": 76,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "SAO-enzo-diaz": {
+  "arquivo": "SAO-enzo-diaz.jpg",
+  "pagina": "Enzo Francescoli",
+  "autor": "DesconhecidoUnknown author",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Enzo_Francescoli_in_2018.png",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-enzo-diaz.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 322,
+   "avisos": []
+  }
+ },
+ "SAO-arboleda": {
+  "arquivo": "SAO-arboleda.jpg",
+  "pagina": "Robert Arboleda",
+  "autor": "Douglas Teixeira from Santos, Brasil",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Robert_Arboleda_-_16_de_setembro_de_2018.jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-arboleda.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.12,
+   "rosto_px": 31,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAO-alan-franco": {
+  "arquivo": "SAO-alan-franco.jpg",
+  "pagina": "Alan Ruschel",
+  "autor": "Sirli Freitas/Chapecoense",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Alanruschel.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-alan-franco.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.52,
+   "rosto_px": 140,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "SAO-sabino": {
+  "arquivo": "SAO-sabino.jpg",
+  "pagina": "Somália (atacante)",
+  "autor": "Palácio do Planalto",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Som%C3%A1lia.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-sabino.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.48,
+   "rosto_px": 88,
+   "avisos": []
+  }
+ },
+ "SAO-oscar": {
+  "arquivo": "SAO-oscar.jpg",
+  "pagina": "Oscar Emboaba",
+  "autor": "Ailura",
+  "licenca": "CC BY-SA 3.0 at",
+  "fonte": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5022.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-oscar.webp",
+  "qualidade": {
+   "frontal": false,
+   "avisos": [
+    "sem rosto detectado"
+   ]
+  }
+ },
+ "SAO-marcos-antonio": {
+  "arquivo": "SAO-marcos-antonio.jpg",
+  "pagina": "Índio (futebolista, 1975)",
+  "autor": "Aguante Comunicação",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:%C3%8Dndio_-_Internacional_(14113156858).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-marcos-antonio.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.3,
+   "rosto_px": 81,
+   "avisos": []
+  }
+ },
+ "SAO-pablo-maia": {
+  "arquivo": "SAO-pablo-maia.jpg",
+  "pagina": "Caio Paulista",
+  "autor": "NullReason",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Caio-PaulistaPalmeiras-Sao-Paulo-ago24.jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-pablo-maia.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.19,
+   "rosto_px": 44,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAO-bobadilla": {
+  "arquivo": "SAO-bobadilla.jpg",
+  "pagina": "Raúl Bobadilla",
+  "autor": "Borusse86",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Raulbobadilla.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-bobadilla.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.2,
+   "rosto_px": 161,
+   "avisos": []
+  }
+ },
+ "SAO-alisson": {
+  "arquivo": "SAO-alisson.jpg",
+  "pagina": "Alisson (futebolista)",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Alisson_S%C3%A3o_Paulo.jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-alisson.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.95,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAO-lucas-moura": {
+  "arquivo": "SAO-lucas-moura.jpg",
+  "pagina": "Lucas Moura",
+  "autor": "Steffen Prößdorf",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3703_by_Stepro.jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-lucas-moura.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.89,
+   "rosto_px": 183,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "SAO-calleri": {
+  "arquivo": "SAO-calleri.jpg",
+  "pagina": "Jonathan Calleri",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Calleri_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-calleri.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.35,
+   "rosto_px": 112,
+   "avisos": []
+  }
+ },
+ "SAO-luciano": {
+  "arquivo": "SAO-luciano.jpg",
+  "pagina": "Luciano da Rocha Neves",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Luciano-Sao-Paulo-Juventude-jun-2022_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-luciano.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.13,
+   "rosto_px": 42,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAO-ferreirinha": {
+  "arquivo": "SAO-ferreirinha.jpg",
+  "pagina": "Márcio Rafael Ferreira de Souza",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Rafinha-Sao-Paulo-Juventude-jun-2022-2.jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-ferreirinha.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.54,
+   "rosto_px": 115,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "BOT-raul": {
+  "arquivo": "BOT-raul.jpg",
+  "pagina": "Pedro Raul",
+  "autor": "TV Central do Timão",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Pedro_Raul_2026.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/BOT-raul.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.24,
+   "rosto_px": 217,
+   "avisos": []
+  }
+ },
+ "BOT-vitinho": {
+  "arquivo": "BOT-vitinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-vitinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 159,
+   "avisos": []
+  }
+ },
+ "BOT-alex-telles": {
+  "arquivo": "BOT-alex-telles.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-alex-telles.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.12,
+   "rosto_px": 164,
+   "avisos": []
+  }
+ },
+ "BOT-marcal": {
+  "arquivo": "BOT-marcal.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-marcal.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 48,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BOT-barboza": {
+  "arquivo": "BOT-barboza.jpg",
+  "pagina": "Alexander Barboza",
+  "autor": "Jimmy Baikovicius",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1arol_3_Botafogo_1_-_-_241030-1250_-_Alexander_Barboza.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/BOT-barboza.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.65,
+   "rosto_px": 66,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BOT-bastos": {
+  "arquivo": "BOT-bastos.jpg",
+  "pagina": "Bastos (futebolista)",
+  "autor": "Анна Нэсси",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Bastos_2021.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/BOT-bastos.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 104,
+   "avisos": []
+  }
+ },
+ "BOT-marlon-freitas": {
+  "arquivo": "BOT-marlon-freitas.jpg",
+  "pagina": "Marlon Freitas",
+  "autor": "NullReason",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Marlon-Freitas-Palmeiras-Jacuipense-abr26.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/BOT-marlon-freitas.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.76,
+   "rosto_px": 158,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "BOT-gregore": {
+  "arquivo": "BOT-gregore.jpg",
+  "pagina": "Wesley Gassova Ribeiro Teixeira",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:CORINTHIANS_X_NEWELL%27S_OLD_BOYS%E2%80%93_COPA_SUL-AMERICANA_2023_-_Wesley_Gassova.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/BOT-gregore.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.45,
+   "rosto_px": 117,
+   "avisos": []
+  }
+ },
+ "BOT-savarino": {
+  "arquivo": "BOT-savarino.jpg",
+  "pagina": "Jefferson Savarino",
+  "autor": "Hayden Schiff from Cincinnati, USA",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:USAvVEN_2019-06-09_-_Jefferson_Savarino_(51169633652)_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/BOT-savarino.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.27,
+   "rosto_px": 197,
+   "avisos": []
+  }
+ },
+ "BOT-danilo-barbosa": {
+  "arquivo": "BOT-danilo-barbosa.jpg",
+  "pagina": "Danilo Barbosa",
+  "autor": "Supporterhéninois",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_OGC_Nice_(10-04-2022)_33.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/BOT-danilo-barbosa.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.73,
+   "rosto_px": 76,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "BOT-artur": {
+  "arquivo": "BOT-artur.jpg",
+  "pagina": "Artur Victor",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52632859374).jpg",
+  "verificada": true,
+  "recorte": "recortes/BOT-artur.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.59,
+   "rosto_px": 117,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "BOT-arthur-cabral": {
+  "arquivo": "BOT-arthur-cabral.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-arthur-cabral.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 60,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BOT-matheus-martins": {
+  "arquivo": "BOT-matheus-martins.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-matheus-martins.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 44,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "FLU-fabio": {
+  "arquivo": "FLU-fabio.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-fabio.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 53,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "FLU-samuel-xavier": {
+  "arquivo": "FLU-samuel-xavier.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-samuel-xavier.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 154,
+   "avisos": []
+  }
+ },
+ "FLU-rene": {
+  "arquivo": "FLU-rene.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-rene.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 156,
+   "avisos": []
+  }
+ },
+ "FLU-thiago-silva": {
+  "arquivo": "FLU-thiago-silva.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-thiago-silva.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 175,
+   "avisos": []
+  }
+ },
+ "FLU-freytes": {
+  "arquivo": "FLU-freytes.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-freytes.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 79,
+   "avisos": []
+  }
+ },
+ "FLU-ignacio": {
+  "arquivo": "FLU-ignacio.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-ignacio.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 98,
+   "avisos": []
+  }
+ },
+ "FLU-martinelli": {
+  "arquivo": "FLU-martinelli.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-martinelli.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 62,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "FLU-hercules": {
+  "arquivo": "FLU-hercules.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-hercules.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 166,
+   "avisos": []
+  }
+ },
+ "FLU-ganso": {
+  "arquivo": "FLU-ganso.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-ganso.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 73,
+   "avisos": []
+  }
+ },
+ "FLU-nonato": {
+  "arquivo": "FLU-nonato.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-nonato.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 88,
+   "avisos": []
+  }
+ },
+ "FLU-lucho-acosta": {
+  "arquivo": "FLU-lucho-acosta.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-lucho-acosta.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 113,
+   "avisos": []
+  }
+ },
+ "FLU-canobbio": {
+  "arquivo": "FLU-canobbio.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-canobbio.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 71,
+   "avisos": []
+  }
+ },
+ "FLU-german-cano": {
+  "arquivo": "FLU-german-cano.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-german-cano.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 205,
+   "avisos": []
+  }
+ },
+ "FLU-everaldo": {
+  "arquivo": "FLU-everaldo.jpg",
+  "pagina": "Yeferson Soteldo",
+  "autor": "SuperCampeonX",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Soteldo_2018_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/FLU-everaldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.47,
+   "rosto_px": 191,
+   "avisos": []
+  }
+ },
+ "CAM-everson": {
+  "arquivo": "CAM-everson.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-everson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 71,
+   "avisos": []
+  }
+ },
+ "CAM-guilherme-arana": {
+  "arquivo": "CAM-guilherme-arana.jpg",
+  "pagina": "Guilherme Arana",
+  "autor": "Agencia de Noticias ANDES",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Guilherme_Arana_2017.jpg",
+  "verificada": true,
+  "recorte": "recortes/CAM-guilherme-arana.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.18,
+   "rosto_px": 172,
+   "avisos": []
+  }
+ },
+ "CAM-natanael": {
+  "arquivo": "CAM-natanael.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-natanael.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 75,
+   "avisos": []
+  }
+ },
+ "CAM-saravia": {
+  "arquivo": "CAM-saravia.jpg",
+  "pagina": "Renzo Saravia",
+  "autor": "Sport Club Internacional",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Renzo-saravia-inter2020.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/CAM-saravia.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 178,
+   "avisos": []
+  }
+ },
+ "CAM-junior-alonso": {
+  "arquivo": "CAM-junior-alonso.jpg",
+  "pagina": "Junior Alonso",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Junior_Alonso_France_v_Paraguay_4_July_2026-129.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/CAM-junior-alonso.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.21,
+   "rosto_px": 191,
+   "avisos": []
+  }
+ },
+ "CAM-lyanco": {
+  "arquivo": "CAM-lyanco.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-lyanco.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.16,
+   "rosto_px": 167,
+   "avisos": []
+  }
+ },
+ "CAM-vitor-hugo": {
+  "arquivo": "CAM-vitor-hugo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-vitor-hugo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 78,
+   "avisos": []
+  }
+ },
+ "CAM-gustavo-scarpa": {
+  "arquivo": "CAM-gustavo-scarpa.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-gustavo-scarpa.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAM-fausto-vera": {
+  "arquivo": "CAM-fausto-vera.jpg",
+  "pagina": "Fausto Vera",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Paulist%C3%A3o_A1_-_S%C3%A3o_Bernardo_2x0_Corinthians_03.jpg",
+  "verificada": true,
+  "recorte": "recortes/CAM-fausto-vera.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.19,
+   "rosto_px": 69,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAM-igor-gomes": {
+  "arquivo": "CAM-igor-gomes.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-igor-gomes.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 167,
+   "avisos": []
+  }
+ },
+ "CAM-bernard": {
+  "arquivo": "CAM-bernard.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-bernard.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.31,
+   "rosto_px": 182,
+   "avisos": []
+  }
+ },
+ "CAM-hulk": {
+  "arquivo": "CAM-hulk.jpg",
+  "pagina": "Hulk (futebolista)",
+  "autor": "Вячеслав Евдокимов",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Spar-Zen2015_(3).jpg",
+  "verificada": true,
+  "recorte": "recortes/CAM-hulk.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 149,
+   "avisos": []
+  }
+ },
+ "CAM-rony": {
+  "arquivo": "CAM-rony.jpg",
+  "pagina": "Rony",
+  "autor": "NullReason",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Rony-Palmeiras-Santos-jan24.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/CAM-rony.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.25,
+   "rosto_px": 181,
+   "avisos": []
+  }
+ },
+ "CAM-cuello": {
+  "arquivo": "CAM-cuello.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-cuello.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.32,
+   "rosto_px": 189,
+   "avisos": []
+  }
+ },
+ "CAM-dudu": {
+  "arquivo": "CAM-dudu.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-dudu.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 76,
+   "avisos": []
+  }
+ },
+ "CRU-cassio": {
+  "arquivo": "CRU-cassio.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-cassio.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 70,
+   "avisos": []
+  }
+ },
+ "CRU-leo-aragao": {
+  "arquivo": "CRU-leo-aragao.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-leo-aragao.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 179,
+   "avisos": []
+  }
+ },
+ "CRU-william": {
+  "arquivo": "CRU-william.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-william.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.11,
+   "rosto_px": 119,
+   "avisos": []
+  }
+ },
+ "CRU-kaiki": {
+  "arquivo": "CRU-kaiki.jpg",
+  "pagina": "Kaiki Bruno",
+  "autor": "Yara Fonseca",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Kaiki-3.png",
+  "duvidosa": true,
+  "recorte": "recortes/CRU-kaiki.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 129,
+   "avisos": []
+  }
+ },
+ "CRU-fagner": {
+  "arquivo": "CRU-fagner.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-fagner.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 76,
+   "avisos": []
+  }
+ },
+ "CRU-fabricio-bruno": {
+  "arquivo": "CRU-fabricio-bruno.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-fabricio-bruno.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 71,
+   "avisos": []
+  }
+ },
+ "CRU-villalba": {
+  "arquivo": "CRU-villalba.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-villalba.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 54,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CRU-jonathan-jesus": {
+  "arquivo": "CRU-jonathan-jesus.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-jonathan-jesus.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 70,
+   "avisos": []
+  }
+ },
+ "CRU-lucas-romero": {
+  "arquivo": "CRU-lucas-romero.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-lucas-romero.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 51,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CRU-christian": {
+  "arquivo": "CRU-christian.jpg",
+  "pagina": "Christian Vieri",
+  "autor": "Roberto Vicario",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Christian_Vieri_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/CRU-christian.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 314,
+   "avisos": []
+  }
+ },
+ "CRU-matheus-pereira": {
+  "arquivo": "CRU-matheus-pereira.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-matheus-pereira.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 58,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CRU-lucas-silva": {
+  "arquivo": "CRU-lucas-silva.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-lucas-silva.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 76,
+   "avisos": []
+  }
+ },
+ "CRU-walace": {
+  "arquivo": "CRU-walace.jpg",
+  "pagina": "Walace",
+  "autor": "Fernando Frazão/Agência Brasil",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Walace_Souza_Silva.jpg",
+  "verificada": true,
+  "recorte": "recortes/CRU-walace.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.09,
+   "rosto_px": 203,
+   "avisos": []
+  }
+ },
+ "CRU-kaio-jorge": {
+  "arquivo": "CRU-kaio-jorge.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-kaio-jorge.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 131,
+   "avisos": []
+  }
+ },
+ "CRU-gabigol": {
+  "arquivo": "CRU-gabigol.jpg",
+  "pagina": "Gabigol",
+  "autor": "Arthur Miranda",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Gabriel_Barbosa_2022.jpg",
+  "verificada": true,
+  "recorte": "recortes/CRU-gabigol.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 141,
+   "avisos": []
+  }
+ },
+ "CRU-wanderson": {
+  "arquivo": "CRU-wanderson.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-wanderson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 59,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "INT-anthoni": {
+  "arquivo": "INT-anthoni.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-anthoni.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 95,
+   "avisos": []
+  }
+ },
+ "INT-bernabei": {
+  "arquivo": "INT-bernabei.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-bernabei.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 151,
+   "avisos": []
+  }
+ },
+ "INT-aguirre": {
+  "arquivo": "INT-aguirre.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-aguirre.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.15,
+   "rosto_px": 136,
+   "avisos": []
+  }
+ },
+ "INT-vitao": {
+  "arquivo": "INT-vitao.jpg",
+  "pagina": "Vitão (futebolista)",
+  "autor": "football.ua",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Vit%C3%A3o2020.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/INT-vitao.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.26,
+   "rosto_px": 68,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "INT-mercado": {
+  "arquivo": "INT-mercado.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-mercado.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.1,
+   "rosto_px": 179,
+   "avisos": []
+  }
+ },
+ "INT-alan-patrick": {
+  "arquivo": "INT-alan-patrick.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-alan-patrick.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.1,
+   "rosto_px": 446,
+   "avisos": []
+  }
+ },
+ "INT-thiago-maia": {
+  "arquivo": "INT-thiago-maia.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-thiago-maia.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 439,
+   "avisos": []
+  }
+ },
+ "INT-fernando": {
+  "arquivo": "INT-fernando.jpg",
+  "pagina": "Fernando Reges",
+  "autor": "Дмитрий Пукалик",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Fernando_Francisco_Reges_2020.jpg",
+  "verificada": true,
+  "recorte": "recortes/INT-fernando.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.78,
+   "rosto_px": 65,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "INT-bruno-henrique": {
+  "arquivo": "INT-bruno-henrique.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-bruno-henrique.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 413,
+   "avisos": []
+  }
+ },
+ "INT-carbonero": {
+  "arquivo": "INT-carbonero.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-carbonero.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 409,
+   "avisos": []
+  }
+ },
+ "INT-borre": {
+  "arquivo": "INT-borre.jpg",
+  "pagina": "Rafael Santos Borré",
+  "autor": "MAGERSA78",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:RAFAEL_BORRE_(cropped2).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/INT-borre.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 256,
+   "avisos": []
+  }
+ },
+ "INT-enner-valencia": {
+  "arquivo": "INT-enner-valencia.jpg",
+  "pagina": "Enner Valencia",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/INT-enner-valencia.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.41,
+   "rosto_px": 212,
+   "avisos": []
+  }
+ },
+ "INT-vitinho": {
+  "arquivo": "INT-vitinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-vitinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 179,
+   "avisos": []
+  }
+ },
+ "GRE-tiago-volpi": {
+  "arquivo": "GRE-tiago-volpi.jpg",
+  "pagina": "Luan Polli",
+  "autor": "Record TV Goiás",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Luan_Polli.png",
+  "duvidosa": true,
+  "recorte": "recortes/GRE-tiago-volpi.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.19,
+   "rosto_px": 163,
+   "avisos": []
+  }
+ },
+ "GRE-gabriel-grando": {
+  "arquivo": "GRE-gabriel-grando.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-gabriel-grando.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 192,
+   "avisos": []
+  }
+ },
+ "GRE-marlon": {
+  "arquivo": "GRE-marlon.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-marlon.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 183,
+   "avisos": []
+  }
+ },
+ "GRE-joao-pedro": {
+  "arquivo": "GRE-joao-pedro.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-joao-pedro.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 178,
+   "avisos": []
+  }
+ },
+ "GRE-kannemann": {
+  "arquivo": "GRE-kannemann.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-kannemann.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 172,
+   "avisos": []
+  }
+ },
+ "GRE-wagner-leonardo": {
+  "arquivo": "GRE-wagner-leonardo.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-wagner-leonardo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 164,
+   "avisos": []
+  }
+ },
+ "GRE-jemerson": {
+  "arquivo": "GRE-jemerson.jpg",
+  "pagina": "Jemerson",
+  "autor": "Вячеслав Евдокимов",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:399036_sPICT.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/GRE-jemerson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.12,
+   "rosto_px": 65,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "GRE-villasanti": {
+  "arquivo": "GRE-villasanti.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-villasanti.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 101,
+   "avisos": []
+  }
+ },
+ "GRE-dodi": {
+  "arquivo": "GRE-dodi.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-dodi.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 167,
+   "avisos": []
+  }
+ },
+ "GRE-cristaldo": {
+  "arquivo": "GRE-cristaldo.jpg",
+  "pagina": "Dudu (futebolista, 1992)",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Dudu-Palmeiras-Cuiaba-jul-2022-5.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/GRE-cristaldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.43,
+   "rosto_px": 44,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "GRE-edenilson": {
+  "arquivo": "GRE-edenilson.jpg",
+  "pagina": "Edenilson",
+  "autor": "Tomofumi Kitano",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Edeilson_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/GRE-edenilson.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.66,
+   "rosto_px": 110,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "GRE-braithwaite": {
+  "arquivo": "GRE-braithwaite.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-braithwaite.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 169,
+   "avisos": []
+  }
+ },
+ "GRE-amuzu": {
+  "arquivo": "GRE-amuzu.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-amuzu.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 156,
+   "avisos": []
+  }
+ },
+ "GRE-alysson": {
+  "arquivo": "GRE-alysson.jpg",
+  "pagina": "Roger Ibañez",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Ibanez_Brazil_V_Morocco_13_June_2026-66.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/GRE-alysson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.27,
+   "rosto_px": 171,
+   "avisos": []
+  }
+ },
+ "VAS-leo-jardim": {
+  "arquivo": "VAS-leo-jardim.jpg",
+  "pagina": "Léo Jardim",
+  "autor": "Supporterhéninois",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:RC_Lens_-_Lille_OSC_(17-09-2021)_30.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-leo-jardim.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.79,
+   "rosto_px": 58,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VAS-paulo-henrique": {
+  "arquivo": "VAS-paulo-henrique.jpg",
+  "pagina": "Paulo Henrique (futebolista)",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Paulo-Henrique-Juventude-Corinthians-jun-2022.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-paulo-henrique.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.17,
+   "rosto_px": 247,
+   "avisos": []
+  }
+ },
+ "VAS-lucas-piton": {
+  "arquivo": "VAS-lucas-piton.jpg",
+  "pagina": "Lucas Piton",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Lucas-Piton-Corinthians-jul-2022.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-lucas-piton.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 186,
+   "avisos": []
+  }
+ },
+ "VAS-joao-victor": {
+  "arquivo": "VAS-joao-victor.jpg",
+  "pagina": "João Victor (futebolista, 1998)",
+  "autor": "Sport Lisboa e Benfica",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Victor.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/VAS-joao-victor.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.3,
+   "rosto_px": 174,
+   "avisos": []
+  }
+ },
+ "VAS-lucas-freitas": {
+  "arquivo": "VAS-lucas-freitas.jpg",
+  "pagina": "Lucas Piton",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Lucas-Piton-Corinthians-jul-2022.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-lucas-freitas.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 186,
+   "avisos": []
+  }
+ },
+ "VAS-nuno-moreira": {
+  "arquivo": "VAS-nuno-moreira.jpg",
+  "pagina": "Nuno Moreira",
+  "autor": "Werner100359",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_Sporting_Lissabon_(UEFA_Youth_League_Play_off,_7._Februar_2018).jpg_14_(Nuno_Moreira)_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-nuno-moreira.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 1.03,
+   "rosto_px": 195,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "BAH-gilberto": {
+  "arquivo": "BAH-gilberto.jpg",
+  "pagina": "Gilberto Oliveira Souza Júnior",
+  "autor": "Copa do Nordeste",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Gilberto_Oliveira.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/BAH-gilberto.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.39,
+   "rosto_px": 180,
+   "avisos": []
+  }
+ },
+ "BAH-luciano-juba": {
+  "arquivo": "BAH-luciano-juba.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-luciano-juba.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 60,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-kanu": {
+  "arquivo": "BAH-kanu.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-kanu.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 77,
+   "avisos": []
+  }
+ },
+ "BAH-david-duarte": {
+  "arquivo": "BAH-david-duarte.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-david-duarte.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 59,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-gabriel-xavier": {
+  "arquivo": "BAH-gabriel-xavier.jpg",
+  "pagina": "Gabriel Xavier",
+  "autor": "Georges Duarte",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Gabriel_Xavier_2016-03-06_at_16.48.13.png",
+  "duvidosa": true,
+  "recorte": "recortes/BAH-gabriel-xavier.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.87,
+   "rosto_px": 44,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-everton-ribeiro": {
+  "arquivo": "BAH-everton-ribeiro.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-everton-ribeiro.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.1,
+   "rosto_px": 75,
+   "avisos": []
+  }
+ },
+ "BAH-jean-lucas": {
+  "arquivo": "BAH-jean-lucas.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-jean-lucas.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 81,
+   "avisos": []
+  }
+ },
+ "BAH-caio-alexandre": {
+  "arquivo": "BAH-caio-alexandre.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-caio-alexandre.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 65,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-rodrigo-nestor": {
+  "arquivo": "BAH-rodrigo-nestor.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-rodrigo-nestor.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-cauly": {
+  "arquivo": "BAH-cauly.jpg",
+  "pagina": "Joaquín Piquerez",
+  "autor": "NullReason",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Joaquin-piquerez-palmeiras-internacional-sep2025-2.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/BAH-cauly.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.13,
+   "rosto_px": 129,
+   "avisos": []
+  }
+ },
+ "BAH-willian-jose": {
+  "arquivo": "BAH-willian-jose.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-willian-jose.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 65,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-ademir": {
+  "arquivo": "BAH-ademir.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-ademir.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 175,
+   "avisos": []
+  }
+ },
+ "FLA-matheus-cunha": {
+  "arquivo": "FLA-matheus-cunha.jpg",
+  "pagina": "Matheus Cunha",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/FLA-matheus-cunha.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.8,
+   "rosto_px": 104,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "FLA-varela": {
+  "arquivo": "FLA-varela.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-varela.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 161,
+   "avisos": []
+  }
+ },
+ "FLA-emerson-royal": {
+  "arquivo": "FLA-emerson-royal.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-emerson-royal.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 183,
+   "avisos": []
+  }
+ },
+ "FLA-alex-sandro": {
+  "arquivo": "FLA-alex-sandro.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-alex-sandro.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 152,
+   "avisos": []
+  }
+ },
+ "FLA-ayrton-lucas": {
+  "arquivo": "FLA-ayrton-lucas.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-ayrton-lucas.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 161,
+   "avisos": []
+  }
+ },
+ "PAL-felipe-anderson": {
+  "arquivo": "PAL-felipe-anderson.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-felipe-anderson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 172,
+   "avisos": []
+  }
+ },
+ "PAL-paulinho": {
+  "arquivo": "PAL-paulinho.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-paulinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 172,
+   "avisos": []
+  }
+ },
+ "COR-hugo-souza": {
+  "arquivo": "COR-hugo-souza.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-hugo-souza.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 38,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-felipe-longo": {
+  "arquivo": "COR-felipe-longo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-felipe-longo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 59,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-matheuzinho": {
+  "arquivo": "COR-matheuzinho.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-matheuzinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 185,
+   "avisos": []
+  }
+ },
+ "VAS-robert-renan": {
+  "arquivo": "VAS-robert-renan.jpg",
+  "pagina": "Robert Renan",
+  "autor": "Evgeniy Asmolov",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Robert_Renan_in_Zenit_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-robert-renan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.09,
+   "rosto_px": 69,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VAS-coutinho": {
+  "arquivo": "VAS-coutinho.jpg",
+  "pagina": "Philippe Coutinho",
+  "autor": "Granada",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Philippe_Coutinho_850_1692.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-coutinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.11,
+   "rosto_px": 237,
+   "avisos": []
+  }
+ },
+ "VAS-hugo-moura": {
+  "arquivo": "VAS-hugo-moura.jpg",
+  "pagina": "Hugo Moura",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Hugo_Moura_-_S%C3%89RIE_A_-_PALMEIRAS_0_X_2_ATHLETICO_PARANAENSE_-_52193228890_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/VAS-hugo-moura.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.65,
+   "rosto_px": 103,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "VAS-tche-tche": {
+  "arquivo": "VAS-tche-tche.jpg",
+  "pagina": "Tchê Tchê",
+  "autor": "Dynamomania.com",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%92%D0%BE%D1%80%D1%81%D0%BA%D0%BB%D0%B0%C2%BB_1-0._25_%D0%B8%D1%8E%D0%BB%D1%8F_2018_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_889537_(Tch%C3%AA_Tch%C3%AA).jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-tche-tche.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.46,
+   "rosto_px": 133,
+   "avisos": []
+  }
+ },
+ "VAS-rayan": {
+  "arquivo": "VAS-rayan.jpg",
+  "pagina": "Rayan",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Rayan_Brazil_V_Morocco_13_June_2026-142.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/VAS-rayan.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.51,
+   "rosto_px": 185,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "VAS-vegetti": {
+  "arquivo": "VAS-vegetti.jpg",
+  "pagina": "Pablo Vegetti",
+  "autor": "Hablemos de Belgrano - Youtube",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Pablo_Vegetti_dando_uma_entrevista_em_2021_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/VAS-vegetti.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.61,
+   "rosto_px": 97,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "VAS-andres-gomez": {
+  "arquivo": "VAS-andres-gomez.jpg",
+  "pagina": "Andrés Gómez (futebolista)",
+  "autor": "Fotografía oficial de la Presidencia de Colombia",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Carlos_Andr%C3%A9s_G%C3%B3mez_2026.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-andres-gomez.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.97,
+   "rosto_px": 237,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "BAH-marcos-felipe": {
+  "arquivo": "BAH-marcos-felipe.jpg",
+  "pagina": "Marcos Roberto Silveira Reis",
+  "autor": "History Channel",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Marcos-history-channel-3_(cropped).png",
+  "duvidosa": true,
+  "recorte": "recortes/BAH-marcos-felipe.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.26,
+   "rosto_px": 158,
+   "avisos": []
+  }
+ },
+ "BAH-ronaldo": {
+  "arquivo": "BAH-ronaldo.jpg",
+  "pagina": "Ronaldo Strada",
+  "autor": "ArthurSampaio2008",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:B2ap3_large_diogowski.jpg",
+  "verificada": true,
+  "recorte": "recortes/BAH-ronaldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.13,
+   "rosto_px": 111,
+   "avisos": []
+  }
+ },
+ "SAN-gabriel-brazao": {
+  "arquivo": "SAN-gabriel-brazao.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-gabriel-brazao.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 153,
+   "avisos": []
+  }
+ },
+ "SAN-igor-vinicius": {
+  "arquivo": "SAN-igor-vinicius.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-igor-vinicius.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 176,
+   "avisos": []
+  }
+ },
+ "SAN-mayke": {
+  "arquivo": "SAN-mayke.jpg",
+  "pagina": "Mayke",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Mayke-Palmeiras-Athletico-jul-2022-2_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAN-mayke.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.67,
+   "rosto_px": 55,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAN-escobar": {
+  "arquivo": "SAN-escobar.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-escobar.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 147,
+   "avisos": []
+  }
+ },
+ "SAN-souza": {
+  "arquivo": "SAN-souza.jpg",
+  "pagina": "Robinho Jr.",
+  "autor": "BrazilianDude70",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Robinho_Jr_07-05-2025.png",
+  "recorte": "recortes/SAN-souza.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.39,
+   "rosto_px": 248,
+   "avisos": []
+  }
+ },
+ "SAN-luan-peres": {
+  "arquivo": "SAN-luan-peres.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-luan-peres.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 175,
+   "avisos": []
+  }
+ },
+ "SAN-ze-ivaldo": {
+  "arquivo": "SAN-ze-ivaldo.jpg",
+  "pagina": "Paulo Pezzolano",
+  "autor": "Timmy96",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Paulo_Pezzolano_12072025_(1)_(portrait).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAN-ze-ivaldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.11,
+   "rosto_px": 247,
+   "avisos": []
+  }
+ },
+ "SAN-joao-basso": {
+  "arquivo": "SAN-joao-basso.jpg",
+  "pagina": "João Basso",
+  "autor": "Sport Lisboa e Benfica",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Basso_-_Arouca_2023_(2).png",
+  "duvidosa": true,
+  "recorte": "recortes/SAN-joao-basso.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.13,
+   "rosto_px": 40,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAN-ze-rafael": {
+  "arquivo": "SAN-ze-rafael.jpg",
+  "pagina": "Zé Rafael",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Ze-Rafael-Palmeiras-Athletico-jul-2022_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAN-ze-rafael.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.24,
+   "rosto_px": 121,
+   "avisos": []
+  }
+ },
+ "SAN-tomas-rincon": {
+  "arquivo": "SAN-tomas-rincon.jpg",
+  "pagina": "Edmundo (futebolista)",
+  "autor": "Alex Carvalho",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:EdmundoVasco2008_(cropped_2).jpg",
+  "recorte": "recortes/SAN-tomas-rincon.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.37,
+   "rosto_px": 88,
+   "avisos": []
+  }
+ },
+ "SAN-joao-schmidt": {
+  "arquivo": "SAN-joao-schmidt.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-joao-schmidt.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 196,
+   "avisos": []
+  }
+ },
+ "SAN-gabriel-bontempo": {
+  "arquivo": "SAN-gabriel-bontempo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-gabriel-bontempo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 72,
+   "avisos": []
+  }
+ },
+ "SAN-thaciano": {
+  "arquivo": "SAN-thaciano.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-thaciano.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 160,
+   "avisos": []
+  }
+ },
+ "SAN-neymar": {
+  "arquivo": "SAN-neymar.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-neymar.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 71,
+   "avisos": []
+  }
+ },
+ "SAN-rollheiser": {
+  "arquivo": "SAN-rollheiser.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-rollheiser.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 172,
+   "avisos": []
+  }
+ },
+ "SAN-barreal": {
+  "arquivo": "SAN-barreal.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-barreal.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 164,
+   "avisos": []
+  }
+ },
+ "SAN-guilherme": {
+  "arquivo": "SAN-guilherme.jpg",
+  "pagina": "Pedro Guilherme Abreu dos Santos",
+  "autor": "Wilfredor",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2025-02-18_Pedro_Guilherme_Abreu_dos_Santos.jpg",
+  "recorte": "recortes/SAN-guilherme.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.11,
+   "rosto_px": 92,
+   "avisos": []
+  }
+ },
+ "SAN-tiquinho-soares": {
+  "arquivo": "SAN-tiquinho-soares.jpg",
+  "pagina": "Tiquinho Soares",
+  "autor": "Jimmy Baikovicius",
+  "licenca": "CC BY-SA 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Pe%C3%B1arol_3_Botafogo_1_-_-_241030-1195_-_Tiquinho_Soares.jpg",
+  "recorte": "recortes/SAN-tiquinho-soares.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": false,
+   "avisos": [
+    "sem rosto detectado"
+   ]
+  }
+ },
+ "SAN-lautaro-diaz": {
+  "arquivo": "SAN-lautaro-diaz.jpg",
+  "pagina": "Nico Paz",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAN-lautaro-diaz.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.62,
+   "rosto_px": 145,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "SAN-deivid-washington": {
+  "arquivo": "SAN-deivid-washington.jpg",
+  "pagina": "Deivid Washington",
+  "autor": "Oscarfan123",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Deivid_washington_nottingham_forest_2023.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAN-deivid-washington.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.99,
+   "rosto_px": 80,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "SAN-robinho-jr": {
+  "arquivo": "SAN-robinho-jr.jpg",
+  "pagina": "Robinho Jr.",
+  "autor": "BrazilianDude70",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Robinho_Jr_07-05-2025.png",
+  "recorte": "recortes/SAN-robinho-jr.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.39,
+   "rosto_px": 248,
+   "avisos": []
+  }
+ },
+ "FLU-guilherme-arana": {
+  "arquivo": "FLU-guilherme-arana.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-guilherme-arana.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 210,
+   "avisos": []
+  }
+ },
+ "FLU-alisson": {
+  "arquivo": "FLU-alisson.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-alisson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 204,
+   "avisos": []
+  }
+ },
+ "FLU-hulk": {
+  "arquivo": "FLU-hulk.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-hulk.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.11,
+   "rosto_px": 82,
+   "avisos": []
+  }
+ },
+ "INT-felix-torres": {
+  "arquivo": "INT-felix-torres.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-felix-torres.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 188,
+   "avisos": []
+  }
+ },
+ "BAH-everaldo": {
+  "arquivo": "BAH-everaldo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-everaldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 61,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAN-coutinho": {
+  "arquivo": "SAN-coutinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-coutinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.1,
+   "rosto_px": 96,
+   "avisos": []
+  }
+ },
+ "FLA-vitao": {
+  "arquivo": "FLA-vitao.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-vitao.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.1,
+   "rosto_px": 88,
+   "avisos": []
+  }
+ },
+ "FLA-carrascal": {
+  "arquivo": "FLA-carrascal.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-carrascal.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.14,
+   "rosto_px": 47,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "PAL-marcelo-lomba": {
+  "arquivo": "PAL-marcelo-lomba.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-marcelo-lomba.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 136,
+   "avisos": []
+  }
+ },
+ "PAL-jefte": {
+  "arquivo": "PAL-jefte.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-jefte.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 150,
+   "avisos": []
+  }
+ },
+ "PAL-barboza": {
+  "arquivo": "PAL-barboza.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-barboza.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 77,
+   "avisos": []
+  }
+ },
+ "PAL-benedetti": {
+  "arquivo": "PAL-benedetti.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-benedetti.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.1,
+   "rosto_px": 151,
+   "avisos": []
+  }
+ },
+ "PAL-marlon-freitas": {
+  "arquivo": "PAL-marlon-freitas.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-marlon-freitas.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 201,
+   "avisos": []
+  }
+ },
+ "PAL-jhon-arias": {
+  "arquivo": "PAL-jhon-arias.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-jhon-arias.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 104,
+   "avisos": []
+  }
+ },
+ "PAL-ramon-sosa": {
+  "arquivo": "PAL-ramon-sosa.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-ramon-sosa.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 177,
+   "avisos": []
+  }
+ },
+ "COR-pedro-milans": {
+  "arquivo": "COR-pedro-milans.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-pedro-milans.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 67,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-gabriel-paulista": {
+  "arquivo": "COR-gabriel-paulista.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-gabriel-paulista.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.39,
+   "rosto_px": 153,
+   "avisos": []
+  }
+ },
+ "COR-joao-pedro": {
+  "arquivo": "COR-joao-pedro.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-joao-pedro.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 67,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-allan": {
+  "arquivo": "COR-allan.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-allan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 52,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-charles": {
+  "arquivo": "COR-charles.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-charles.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 71,
+   "avisos": []
+  }
+ },
+ "COR-alex-santana": {
+  "arquivo": "COR-alex-santana.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-alex-santana.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.16,
+   "rosto_px": 126,
+   "avisos": []
+  }
+ },
+ "COR-vitinho": {
+  "arquivo": "COR-vitinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-vitinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 55,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-pedro-raul": {
+  "arquivo": "COR-pedro-raul.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-pedro-raul.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 98,
+   "avisos": []
+  }
+ },
+ "COR-kaio-cesar": {
+  "arquivo": "COR-kaio-cesar.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-kaio-cesar.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 230,
+   "avisos": []
+  }
+ },
+ "SAO-carlos-coronel": {
+  "arquivo": "SAO-carlos-coronel.jpg",
+  "pagina": "Carlos Coronel",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Carlos_Coronel_Red_Bull_Atlanta_5.31.25-05_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-carlos-coronel.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 154,
+   "avisos": []
+  }
+ },
+ "SAO-lucas-ramon": {
+  "arquivo": "SAO-lucas-ramon.jpg",
+  "pagina": "Lucas Moura",
+  "autor": "Steffen Prößdorf",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:2020-03-10_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League_Achtelfinale,_RB_Leipzig_-_Tottenham_Hotspur_1DX_3703_by_Stepro.jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-lucas-ramon.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.89,
+   "rosto_px": 183,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "SAO-aurelio-buta": {
+  "arquivo": "SAO-aurelio-buta.jpg",
+  "pagina": "Carlos Coronel",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Carlos_Coronel_Red_Bull_Atlanta_5.31.25-05_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-aurelio-buta.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 154,
+   "avisos": []
+  }
+ },
+ "SAO-rafael-toloi": {
+  "arquivo": "SAO-rafael-toloi.jpg",
+  "pagina": "Rafael Tolói",
+  "autor": "Ago76",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Rafael_Tol%C3%B3i_02.JPG",
+  "verificada": true,
+  "recorte": "recortes/SAO-rafael-toloi.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.31,
+   "rosto_px": 59,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAO-domingos-duarte": {
+  "arquivo": "SAO-domingos-duarte.jpg",
+  "pagina": "Tim (futebolista)",
+  "autor": "Alexandre Giesbrecht",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Elba_de_P%C3%A1dua_Lima,_o_Tim.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-domingos-duarte.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.49,
+   "rosto_px": 90,
+   "avisos": []
+  }
+ },
+ "SAO-cauly": {
+  "arquivo": "SAO-cauly.jpg",
+  "pagina": "Carlos Coronel",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Carlos_Coronel_Red_Bull_Atlanta_5.31.25-05_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-cauly.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 154,
+   "avisos": []
+  }
+ },
+ "SAO-andre-silva": {
+  "arquivo": "SAO-andre-silva.jpg",
+  "pagina": "André Lima (futebolista)",
+  "autor": "Paulo rsmenezes",
+  "licenca": "CC BY-SA 3.0 br",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Lima.JPG",
+  "duvidosa": true,
+  "recorte": "recortes/SAO-andre-silva.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.27,
+   "rosto_px": 43,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAO-artur": {
+  "arquivo": "SAO-artur.jpg",
+  "pagina": "Artur Victor",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52632859374).jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-artur.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.59,
+   "rosto_px": 117,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "SAO-tete": {
+  "arquivo": "SAO-tete.jpg",
+  "pagina": "Carlos Coronel",
+  "autor": "Bryan Berlin",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Carlos_Coronel_Red_Bull_Atlanta_5.31.25-05_(cropped).jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-tete.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 154,
+   "avisos": []
+  }
+ },
+ "SAO-victor-sa": {
+  "arquivo": "SAO-victor-sa.jpg",
+  "pagina": "Victor Sá",
+  "autor": "Steindy (discussão) 21:29, 5 April 2017 (UTC)",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Victor_Santos_S%C3%A1_-_Kapfenberger_SV_(01).jpg",
+  "verificada": true,
+  "recorte": "recortes/SAO-victor-sa.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 325,
+   "avisos": []
+  }
+ },
+ "BOT-mateo-ponte": {
+  "arquivo": "BOT-mateo-ponte.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-mateo-ponte.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 187,
+   "avisos": []
+  }
+ },
+ "BOT-ferraresi": {
+  "arquivo": "BOT-ferraresi.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-ferraresi.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 64,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BOT-cristian-medina": {
+  "arquivo": "BOT-cristian-medina.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-cristian-medina.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 61,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BOT-edenilson": {
+  "arquivo": "BOT-edenilson.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-edenilson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 51,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BOT-montoro": {
+  "arquivo": "BOT-montoro.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-montoro.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 82,
+   "avisos": []
+  }
+ },
+ "BOT-ziyech": {
+  "arquivo": "BOT-ziyech.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-ziyech.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 71,
+   "avisos": []
+  }
+ },
+ "BOT-junior-santos": {
+  "arquivo": "BOT-junior-santos.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-junior-santos.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 154,
+   "avisos": []
+  }
+ },
+ "BOT-danilo": {
+  "arquivo": "BOT-danilo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-danilo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 68,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "FLU-igor-rabello": {
+  "arquivo": "FLU-igor-rabello.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-igor-rabello.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 82,
+   "avisos": []
+  }
+ },
+ "FLU-otavio": {
+  "arquivo": "FLU-otavio.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-otavio.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 71,
+   "avisos": []
+  }
+ },
+ "FLU-savarino": {
+  "arquivo": "FLU-savarino.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-savarino.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 229,
+   "avisos": []
+  }
+ },
+ "FLU-john-kennedy": {
+  "arquivo": "FLU-john-kennedy.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-john-kennedy.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 176,
+   "avisos": []
+  }
+ },
+ "FLU-rodrigo-castillo": {
+  "arquivo": "FLU-rodrigo-castillo.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-rodrigo-castillo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 122,
+   "avisos": []
+  }
+ },
+ "FLU-soteldo": {
+  "arquivo": "FLU-soteldo.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-soteldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 209,
+   "avisos": []
+  }
+ },
+ "CAM-renan-lodi": {
+  "arquivo": "CAM-renan-lodi.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-renan-lodi.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 163,
+   "avisos": []
+  }
+ },
+ "CAM-leo-duarte": {
+  "arquivo": "CAM-leo-duarte.jpg",
+  "pagina": "Jô (futebolista)",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:J%C3%B4_Corinthians.jpg",
+  "verificada": true,
+  "recorte": "recortes/CAM-leo-duarte.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 1.05,
+   "rosto_px": 84,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "CAM-fred": {
+  "arquivo": "CAM-fred.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-fred.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 77,
+   "avisos": []
+  }
+ },
+ "CAM-alan-franco": {
+  "arquivo": "CAM-alan-franco.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-alan-franco.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 76,
+   "avisos": []
+  }
+ },
+ "CAM-alexsander": {
+  "arquivo": "CAM-alexsander.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-alexsander.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 76,
+   "avisos": []
+  }
+ },
+ "CAM-maycon": {
+  "arquivo": "CAM-maycon.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-maycon.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 79,
+   "avisos": []
+  }
+ },
+ "CAM-tomas-perez": {
+  "arquivo": "CAM-tomas-perez.jpg",
+  "pagina": "João Victor (futebolista, 1998)",
+  "autor": "Sport Lisboa e Benfica",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Victor.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/CAM-tomas-perez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.3,
+   "rosto_px": 174,
+   "avisos": []
+  }
+ },
+ "CAM-reinier": {
+  "arquivo": "CAM-reinier.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-reinier.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 73,
+   "avisos": []
+  }
+ },
+ "CAM-cassierra": {
+  "arquivo": "CAM-cassierra.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-cassierra.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 77,
+   "avisos": []
+  }
+ },
+ "CAM-thiago-borbas": {
+  "arquivo": "CAM-thiago-borbas.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-thiago-borbas.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 72,
+   "avisos": []
+  }
+ },
+ "CRU-matias-vina": {
+  "arquivo": "CRU-matias-vina.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-matias-vina.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 74,
+   "avisos": []
+  }
+ },
+ "CRU-gabriel-rojas": {
+  "arquivo": "CRU-gabriel-rojas.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-gabriel-rojas.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 51,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CRU-joao-marcelo": {
+  "arquivo": "CRU-joao-marcelo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-joao-marcelo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 86,
+   "avisos": []
+  }
+ },
+ "CRU-gerson": {
+  "arquivo": "CRU-gerson.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-gerson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 59,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CRU-matheus-henrique": {
+  "arquivo": "CRU-matheus-henrique.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-matheus-henrique.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 84,
+   "avisos": []
+  }
+ },
+ "CRU-luciano-rodriguez": {
+  "arquivo": "CRU-luciano-rodriguez.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-luciano-rodriguez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 42,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CRU-sinisterra": {
+  "arquivo": "CRU-sinisterra.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-sinisterra.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 76,
+   "avisos": []
+  }
+ },
+ "CRU-gabriel-pec": {
+  "arquivo": "CRU-gabriel-pec.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-gabriel-pec.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 52,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CRU-wesley": {
+  "arquivo": "CRU-wesley.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-wesley.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 50,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CRU-marquinhos": {
+  "arquivo": "CRU-marquinhos.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-marquinhos.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "INT-matheus-bahia": {
+  "arquivo": "INT-matheus-bahia.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-matheus-bahia.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 437,
+   "avisos": []
+  }
+ },
+ "INT-juninho": {
+  "arquivo": "INT-juninho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-juninho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.2,
+   "rosto_px": 160,
+   "avisos": []
+  }
+ },
+ "INT-villagra": {
+  "arquivo": "INT-villagra.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-villagra.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 405,
+   "avisos": []
+  }
+ },
+ "INT-kayky": {
+  "arquivo": "INT-kayky.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-kayky.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 456,
+   "avisos": []
+  }
+ },
+ "INT-alerrandro": {
+  "arquivo": "INT-alerrandro.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-alerrandro.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 458,
+   "avisos": []
+  }
+ },
+ "INT-sanabria": {
+  "arquivo": "INT-sanabria.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-sanabria.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 435,
+   "avisos": []
+  }
+ },
+ "GRE-weverton": {
+  "arquivo": "GRE-weverton.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-weverton.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 167,
+   "avisos": []
+  }
+ },
+ "GRE-marcos-rocha": {
+  "arquivo": "GRE-marcos-rocha.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-marcos-rocha.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 181,
+   "avisos": []
+  }
+ },
+ "GRE-caio-paulista": {
+  "arquivo": "GRE-caio-paulista.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-caio-paulista.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 176,
+   "avisos": []
+  }
+ },
+ "GRE-balbuena": {
+  "arquivo": "GRE-balbuena.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-balbuena.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 166,
+   "avisos": []
+  }
+ },
+ "GRE-gustavo-martins": {
+  "arquivo": "GRE-gustavo-martins.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-gustavo-martins.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 181,
+   "avisos": []
+  }
+ },
+ "GRE-noriega": {
+  "arquivo": "GRE-noriega.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-noriega.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 167,
+   "avisos": []
+  }
+ },
+ "GRE-danilo-barbosa": {
+  "arquivo": "GRE-danilo-barbosa.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-danilo-barbosa.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.18,
+   "rosto_px": 110,
+   "avisos": []
+  }
+ },
+ "GRE-krovinovic": {
+  "arquivo": "GRE-krovinovic.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-krovinovic.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 174,
+   "avisos": []
+  }
+ },
+ "GRE-carlos-vinicius": {
+  "arquivo": "GRE-carlos-vinicius.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-carlos-vinicius.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 172,
+   "avisos": []
+  }
+ },
+ "GRE-pavon": {
+  "arquivo": "GRE-pavon.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-pavon.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 464,
+   "avisos": []
+  }
+ },
+ "GRE-jovane-cabral": {
+  "arquivo": "GRE-jovane-cabral.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-jovane-cabral.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 175,
+   "avisos": []
+  }
+ },
+ "VAS-puma-rodriguez": {
+  "arquivo": "VAS-puma-rodriguez.jpg",
+  "pagina": "Puma Rodríguez",
+  "autor": "Agencia de Noticias ANDES",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Luis_Rodr%C3%ADguez_Bebanz.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-puma-rodriguez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 109,
+   "avisos": []
+  }
+ },
+ "VAS-cuiabano": {
+  "arquivo": "VAS-cuiabano.jpg",
+  "pagina": "Cuiabano (futebolista)",
+  "autor": "Phill ad",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Cuiabano_Botafogo_2025.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-cuiabano.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.15,
+   "rosto_px": 30,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VAS-saldivia": {
+  "arquivo": "VAS-saldivia.jpg",
+  "pagina": "Alan Saldivia",
+  "autor": "Carlos yo",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Alan_Saldivia_Everton_v_Colo-Colo_20230806_03.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-saldivia.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 192,
+   "avisos": []
+  }
+ },
+ "VAS-carlos-cuesta": {
+  "arquivo": "VAS-carlos-cuesta.jpg",
+  "pagina": "Andrés Gómez (futebolista)",
+  "autor": "Fotografía oficial de la Presidencia de Colombia",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Carlos_Andr%C3%A9s_G%C3%B3mez_2026.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-carlos-cuesta.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.97,
+   "rosto_px": 237,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "VAS-thiago-mendes": {
+  "arquivo": "VAS-thiago-mendes.jpg",
+  "pagina": "Thiago Mendes",
+  "autor": "Original:  Steffen Prößdorf; Obra derivada:  MajorPrince",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0064-2_(Thiago_Mendes,_Lyon).jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-thiago-mendes.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.6,
+   "rosto_px": 155,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "VAS-jair": {
+  "arquivo": "VAS-jair.jpg",
+  "pagina": "Jair Pereira",
+  "autor": "Junius",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Jair_Pereira.JPG",
+  "verificada": true,
+  "recorte": "recortes/VAS-jair.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.13,
+   "rosto_px": 135,
+   "avisos": []
+  }
+ },
+ "VAS-hinestroza": {
+  "arquivo": "VAS-hinestroza.jpg",
+  "pagina": "Andrés Gómez (futebolista)",
+  "autor": "Fotografía oficial de la Presidencia de Colombia",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Carlos_Andr%C3%A9s_G%C3%B3mez_2026.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-hinestroza.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.97,
+   "rosto_px": 237,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "VAS-johan-rojas": {
+  "arquivo": "VAS-johan-rojas.jpg",
+  "pagina": "Johan Rojas",
+  "autor": "TheSoccerBoy",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_2-2_Club_Necaxa_(2_August_2025)_22_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/VAS-johan-rojas.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.66,
+   "rosto_px": 30,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VAS-colidio": {
+  "arquivo": "VAS-colidio.jpg",
+  "pagina": "Club Atlético River Plate",
+  "autor": "Club Atlético River Plate",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Club_Atl%C3%A9tico_River_Plate_logo.svg",
+  "duvidosa": true,
+  "recorte": "recortes/VAS-colidio.webp",
+  "qualidade": {
+   "frontal": false,
+   "avisos": [
+    "sem rosto detectado"
+   ]
+  }
+ },
+ "VAS-david": {
+  "arquivo": "VAS-david.jpg",
+  "pagina": "Cuiabano (futebolista)",
+  "autor": "Phill ad",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Cuiabano_Botafogo_2025.jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-david.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.15,
+   "rosto_px": 30,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VAS-brenner": {
+  "arquivo": "VAS-brenner.jpg",
+  "pagina": "Brenner Souza da Silva",
+  "autor": "Hayden Schiff from Cincinnati, USA",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:CINvNYC_2022-06-29_-_Brenner,_%C3%81lvaro_Barreal,_Ray_Gaddis_(52186351647)_(Brenner_crop).jpg",
+  "verificada": true,
+  "recorte": "recortes/VAS-brenner.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.95,
+   "rosto_px": 187,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "BAH-guido-herrera": {
+  "arquivo": "BAH-guido-herrera.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-guido-herrera.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 212,
+   "avisos": []
+  }
+ },
+ "BAH-ze-guilherme": {
+  "arquivo": "BAH-ze-guilherme.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-ze-guilherme.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 233,
+   "avisos": []
+  }
+ },
+ "BAH-marco-moreno": {
+  "arquivo": "BAH-marco-moreno.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-marco-moreno.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 67,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-acevedo": {
+  "arquivo": "BAH-acevedo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-acevedo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 49,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "SAN-rodinei": {
+  "arquivo": "SAN-rodinei.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-rodinei.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 362,
+   "avisos": []
+  }
+ },
+ "SAN-lucas-verissimo": {
+  "arquivo": "SAN-lucas-verissimo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-lucas-verissimo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 72,
+   "avisos": []
+  }
+ },
+ "SAN-rafael-gonzaga": {
+  "arquivo": "SAN-rafael-gonzaga.jpg",
+  "pagina": "Bobô (futebolista, 1962)",
+  "autor": "bahianoticias",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Bob%C3%B4_em_Amigos_de_Neymar_vs._Sele%C3%A7%C3%A3o_Baiana.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/SAN-rafael-gonzaga.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.22,
+   "rosto_px": 117,
+   "avisos": []
+  }
+ },
+ "SAN-willian-arao": {
+  "arquivo": "SAN-willian-arao.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-willian-arao.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 78,
+   "avisos": []
+  }
+ },
+ "SAN-arthur": {
+  "arquivo": "SAN-arthur.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-arthur.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 92,
+   "avisos": []
+  }
+ },
+ "SAN-rony": {
+  "arquivo": "SAN-rony.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-rony.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 105,
+   "avisos": []
+  }
+ },
+ "PAL-emiliano-martinez": {
+  "arquivo": "PAL-emiliano-martinez.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/PAL-emiliano-martinez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 160,
+   "avisos": []
+  }
+ },
+ "BOT-danilo-santos": {
+  "arquivo": "BOT-danilo-santos.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-danilo-santos.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 41,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VAS-adson": {
+  "arquivo": "VAS-adson.jpg",
+  "pagina": "Adson Ferreira Soares",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Adson-Corinthians-jul-2022.jpg",
+  "recorte": "recortes/VAS-adson.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 195,
+   "avisos": []
+  }
+ },
+ "CAP-santos": {
+  "arquivo": "CAP-santos.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-santos.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 71,
+   "avisos": []
+  }
+ },
+ "CAP-gilberto": {
+  "arquivo": "CAP-gilberto.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-gilberto.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 69,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-leo-pele": {
+  "arquivo": "CAP-leo-pele.jpg",
+  "pagina": "Léo Pelé",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A_-_S%C3%83O_PAULO_0_X_0_JUVENTUDE.jpg",
+  "recorte": "recortes/CAP-leo-pele.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.51,
+   "rosto_px": 65,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-arthur-dias": {
+  "arquivo": "CAP-arthur-dias.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-arthur-dias.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 93,
+   "avisos": []
+  }
+ },
+ "CAP-juan-portilla": {
+  "arquivo": "CAP-juan-portilla.jpg",
+  "pagina": "Club Atlético River Plate",
+  "autor": "Club Atlético River Plate",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Club_Atl%C3%A9tico_River_Plate_logo.svg",
+  "recorte": "recortes/CAP-juan-portilla.webp",
+  "duvidosa": true,
+  "qualidade": {
+   "frontal": false,
+   "avisos": [
+    "sem rosto detectado"
+   ]
+  }
+ },
+ "CAP-joao-cruz": {
+  "arquivo": "CAP-joao-cruz.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-joao-cruz.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 57,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-alejandro-garcia": {
+  "arquivo": "CAP-alejandro-garcia.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-alejandro-garcia.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 218,
+   "avisos": []
+  }
+ },
+ "CAP-stiven-mendoza": {
+  "arquivo": "CAP-stiven-mendoza.jpg",
+  "pagina": "Diego Alves",
+  "autor": "Nadine Oliverr",
+  "licenca": "CC0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:DiegoAlvesFlamengo.jpg",
+  "recorte": "recortes/CAP-stiven-mendoza.webp",
+  "duvidosa": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.19,
+   "rosto_px": 48,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CFC-pedro-morisco": {
+  "arquivo": "CFC-pedro-morisco.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-pedro-morisco.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 192,
+   "avisos": []
+  }
+ },
+ "CFC-tinga": {
+  "arquivo": "CFC-tinga.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-tinga.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 201,
+   "avisos": []
+  }
+ },
+ "CFC-bruno-melo": {
+  "arquivo": "CFC-bruno-melo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-bruno-melo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 100,
+   "avisos": []
+  }
+ },
+ "CFC-maicon": {
+  "arquivo": "CFC-maicon.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-maicon.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 94,
+   "avisos": []
+  }
+ },
+ "CFC-rodrigo-moledo": {
+  "arquivo": "CFC-rodrigo-moledo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-rodrigo-moledo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 99,
+   "avisos": []
+  }
+ },
+ "CFC-thiago-santos": {
+  "arquivo": "CFC-thiago-santos.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-thiago-santos.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 77,
+   "avisos": []
+  }
+ },
+ "CFC-nicolas-fonseca": {
+  "arquivo": "CFC-nicolas-fonseca.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-nicolas-fonseca.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 82,
+   "avisos": []
+  }
+ },
+ "CFC-josue": {
+  "arquivo": "CFC-josue.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-josue.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 191,
+   "avisos": []
+  }
+ },
+ "CFC-brian-ocampo": {
+  "arquivo": "CFC-brian-ocampo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-brian-ocampo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 92,
+   "avisos": []
+  }
+ },
+ "CFC-keno": {
+  "arquivo": "CFC-keno.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-keno.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 85,
+   "avisos": []
+  }
+ },
+ "CFC-breno-lopes": {
+  "arquivo": "CFC-breno-lopes.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-breno-lopes.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 84,
+   "avisos": []
+  }
+ },
+ "CFC-pedro-rocha": {
+  "arquivo": "CFC-pedro-rocha.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-pedro-rocha.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 85,
+   "avisos": []
+  }
+ },
+ "CHA-anderson": {
+  "arquivo": "CHA-anderson.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-anderson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 217,
+   "avisos": []
+  }
+ },
+ "CHA-mancha": {
+  "arquivo": "CHA-mancha.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-mancha.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.27,
+   "rosto_px": 57,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CHA-bruno-pacheco": {
+  "arquivo": "CHA-bruno-pacheco.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-bruno-pacheco.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 76,
+   "avisos": []
+  }
+ },
+ "CHA-victor-caetano": {
+  "arquivo": "CHA-victor-caetano.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-victor-caetano.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CHA-vinicius-balieiro": {
+  "arquivo": "CHA-vinicius-balieiro.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-vinicius-balieiro.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 68,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CHA-camilo": {
+  "arquivo": "CHA-camilo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-camilo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 49,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CHA-giovanni-augusto": {
+  "arquivo": "CHA-giovanni-augusto.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-giovanni-augusto.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 203,
+   "avisos": []
+  }
+ },
+ "CHA-marcinho": {
+  "arquivo": "CHA-marcinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-marcinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 78,
+   "avisos": []
+  }
+ },
+ "CHA-franco-rossi": {
+  "arquivo": "CHA-franco-rossi.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-franco-rossi.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 56,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "REM-marcelo-rangel": {
+  "arquivo": "REM-marcelo-rangel.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-marcelo-rangel.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 279,
+   "avisos": []
+  }
+ },
+ "REM-alexandre": {
+  "arquivo": "REM-alexandre.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-alexandre.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 108,
+   "avisos": []
+  }
+ },
+ "REM-yago-pikachu": {
+  "arquivo": "REM-yago-pikachu.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-yago-pikachu.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 358,
+   "avisos": []
+  }
+ },
+ "REM-marcelinho": {
+  "arquivo": "REM-marcelinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-marcelinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 205,
+   "avisos": []
+  }
+ },
+ "REM-marllon": {
+  "arquivo": "REM-marllon.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-marllon.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 163,
+   "avisos": []
+  }
+ },
+ "REM-ze-ivaldo": {
+  "arquivo": "REM-ze-ivaldo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-ze-ivaldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 169,
+   "avisos": []
+  }
+ },
+ "REM-leo-andrade": {
+  "arquivo": "REM-leo-andrade.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-leo-andrade.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 164,
+   "avisos": []
+  }
+ },
+ "REM-patrick": {
+  "arquivo": "REM-patrick.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-patrick.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 189,
+   "avisos": []
+  }
+ },
+ "REM-vitor-bueno": {
+  "arquivo": "REM-vitor-bueno.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-vitor-bueno.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 185,
+   "avisos": []
+  }
+ },
+ "REM-jaja": {
+  "arquivo": "REM-jaja.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-jaja.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 174,
+   "avisos": []
+  }
+ },
+ "REM-eduardo-melo": {
+  "arquivo": "REM-eduardo-melo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-eduardo-melo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 170,
+   "avisos": []
+  }
+ },
+ "MIR-walter": {
+  "arquivo": "MIR-walter.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-walter.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 83,
+   "avisos": []
+  }
+ },
+ "MIR-alex-muralha": {
+  "arquivo": "MIR-alex-muralha.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-alex-muralha.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 76,
+   "avisos": []
+  }
+ },
+ "MIR-daniel-borges": {
+  "arquivo": "MIR-daniel-borges.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-daniel-borges.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 79,
+   "avisos": []
+  }
+ },
+ "MIR-reinaldo": {
+  "arquivo": "MIR-reinaldo.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-reinaldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 86,
+   "avisos": []
+  }
+ },
+ "MIR-victor-luis": {
+  "arquivo": "MIR-victor-luis.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-victor-luis.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 102,
+   "avisos": []
+  }
+ },
+ "MIR-joao-victor": {
+  "arquivo": "MIR-joao-victor.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-joao-victor.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 82,
+   "avisos": []
+  }
+ },
+ "MIR-willian-machado": {
+  "arquivo": "MIR-willian-machado.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-willian-machado.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 80,
+   "avisos": []
+  }
+ },
+ "MIR-lucas-oliveira": {
+  "arquivo": "MIR-lucas-oliveira.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-lucas-oliveira.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 82,
+   "avisos": []
+  }
+ },
+ "MIR-neto-moura": {
+  "arquivo": "MIR-neto-moura.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-neto-moura.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 91,
+   "avisos": []
+  }
+ },
+ "MIR-chico-kim": {
+  "arquivo": "MIR-chico-kim.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-chico-kim.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 85,
+   "avisos": []
+  }
+ },
+ "MIR-shaylon": {
+  "arquivo": "MIR-shaylon.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-shaylon.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 84,
+   "avisos": []
+  }
+ },
+ "MIR-gustavo-silva": {
+  "arquivo": "MIR-gustavo-silva.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-gustavo-silva.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 124,
+   "avisos": []
+  }
+ },
+ "MIR-fernandinho": {
+  "arquivo": "MIR-fernandinho.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-fernandinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 129,
+   "avisos": []
+  }
+ },
+ "MIR-alesson": {
+  "arquivo": "MIR-alesson.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-alesson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 82,
+   "avisos": []
+  }
+ },
+ "MIR-andre-luis": {
+  "arquivo": "MIR-andre-luis.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-andre-luis.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 85,
+   "avisos": []
+  }
+ },
+ "RBB-cleiton": {
+  "arquivo": "RBB-cleiton.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-cleiton.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 55,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-tiago-volpi": {
+  "arquivo": "RBB-tiago-volpi.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-tiago-volpi.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.33,
+   "rosto_px": 207,
+   "avisos": []
+  }
+ },
+ "RBB-andres-hurtado": {
+  "arquivo": "RBB-andres-hurtado.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-andres-hurtado.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.1,
+   "rosto_px": 71,
+   "avisos": []
+  }
+ },
+ "RBB-agustin-sant-anna": {
+  "arquivo": "RBB-agustin-sant-anna.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-agustin-sant-anna.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.13,
+   "rosto_px": 60,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-vanderlan": {
+  "arquivo": "RBB-vanderlan.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-vanderlan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 60,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-fabinho": {
+  "arquivo": "RBB-fabinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-fabinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 70,
+   "avisos": []
+  }
+ },
+ "RBB-gabriel": {
+  "arquivo": "RBB-gabriel.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-gabriel.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 188,
+   "avisos": []
+  }
+ },
+ "RBB-matheus-fernandes": {
+  "arquivo": "RBB-matheus-fernandes.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-matheus-fernandes.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 69,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-rodriguinho": {
+  "arquivo": "RBB-rodriguinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-rodriguinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 69,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-lucas-barbosa": {
+  "arquivo": "RBB-lucas-barbosa.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-lucas-barbosa.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 60,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VIT-yuri-sena": {
+  "arquivo": "VIT-yuri-sena.jpg",
+  "pagina": "Hugo Souza",
+  "autor": "TV Central do Timão",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Hugo_Souza_2025_(cropped).jpg",
+  "recorte": "recortes/VIT-yuri-sena.webp",
+  "duvidosa": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.24,
+   "rosto_px": 144,
+   "avisos": []
+  }
+ },
+ "VIT-ramon": {
+  "arquivo": "VIT-ramon.jpg",
+  "pagina": "Ramon Menezes",
+  "autor": "Victor Kbça",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:RamonVit%C3%B3ria.JPG",
+  "recorte": "recortes/VIT-ramon.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 114,
+   "avisos": []
+  }
+ },
+ "VIT-emanuel-britez": {
+  "arquivo": "VIT-emanuel-britez.jpg",
+  "pagina": "Emanuel Brítez",
+  "autor": "TitiNicola",
+  "licenca": "CC BY-SA 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Emanuel_Britez_Club_Atletico_Union_de_Santa_Fe_60.jpg",
+  "recorte": "recortes/VIT-emanuel-britez.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.14,
+   "rosto_px": 69,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VIT-luan-candido": {
+  "arquivo": "VIT-luan-candido.jpg",
+  "pagina": "Luan Cândido",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:S%C3%A9rie_A1_Bragantino_1x0_Corinthians_(52632089527).jpg",
+  "recorte": "recortes/VIT-luan-candido.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.37,
+   "rosto_px": 53,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VIT-caca": {
+  "arquivo": "VIT-caca.jpg",
+  "pagina": "Hulk (futebolista)",
+  "autor": "Вячеслав Евдокимов",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Spar-Zen2015_(3).jpg",
+  "recorte": "recortes/VIT-caca.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 149,
+   "avisos": []
+  }
+ },
+ "VIT-gabriel-baralhas": {
+  "arquivo": "VIT-gabriel-baralhas.jpg",
+  "pagina": "Rogério Ceni",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Rogerio-Ceni-Sao-Paulo-Juventude-jun-2022_(cropped).jpg",
+  "recorte": "recortes/VIT-gabriel-baralhas.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.64,
+   "rosto_px": 65,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)",
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "VIT-walace": {
+  "arquivo": "VIT-walace.jpg",
+  "pagina": "Walace",
+  "autor": "Fernando Frazão/Agência Brasil",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Walace_Souza_Silva.jpg",
+  "recorte": "recortes/VIT-walace.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.09,
+   "rosto_px": 203,
+   "avisos": []
+  }
+ },
+ "VIT-emmanuel-martinez": {
+  "arquivo": "VIT-emmanuel-martinez.jpg",
+  "pagina": "Adrián Emmanuel Martínez",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Brasileir%C3%A3o_S%C3%A9rie_A-_Bragantino_4_x_2_Coritiba_-_Adri%C3%A1n_Mart%C3%ADnez.jpg",
+  "recorte": "recortes/VIT-emmanuel-martinez.webp",
+  "duvidosa": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.24,
+   "rosto_px": 145,
+   "avisos": []
+  }
+ },
+ "VIT-matheuzinho": {
+  "arquivo": "VIT-matheuzinho.jpg",
+  "pagina": "Matheuzinho (futebolista, 2000)",
+  "autor": "TV Central do Timão",
+  "licenca": "CC BY 4.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Matheuzinho_2026_(cropped).jpg",
+  "recorte": "recortes/VIT-matheuzinho.webp",
+  "duvidosa": true,
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.18,
+   "rosto_px": 193,
+   "avisos": []
+  }
+ },
+ "VIT-marinho": {
+  "arquivo": "VIT-marinho.jpg",
+  "pagina": "Mário Sérgio Santos Costa",
+  "autor": "Show do Esporte",
+  "licenca": "CC BY 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Marinho.jpg",
+  "recorte": "recortes/VIT-marinho.webp",
+  "verificada": true,
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.86,
+   "rosto_px": 90,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "VIT-osvaldo": {
+  "arquivo": "VIT-osvaldo.jpg",
+  "pagina": "Osvaldo Filho",
+  "autor": "Israel Cidade",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:OsvaldoFluminense2017.jpg",
+  "recorte": "recortes/VIT-osvaldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 94,
+   "avisos": []
+  }
+ },
+ "VIT-erick": {
+  "arquivo": "VIT-erick.jpg",
+  "pagina": "Erick Pulgar",
+  "autor": "DSanchez17",
+  "licenca": "CC BY 2.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:ErickPulgar.png",
+  "recorte": "recortes/VIT-erick.webp",
+  "duvidosa": true,
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.84,
+   "rosto_px": 122,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "COR-andre": {
+  "arquivo": "COR-andre.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-andre.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 187,
+   "avisos": []
+  }
+ },
+ "CFC-keiller": {
+  "arquivo": "CFC-keiller.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-keiller.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 78,
+   "avisos": []
+  }
+ },
+ "VIT-lucas-arcanjo": {
+  "arquivo": "VIT-lucas-arcanjo.jpg",
+  "pagina": "Iury Castilho",
+  "autor": "БОГДАН ЗАЯЦ",
+  "licenca": "CC BY-SA 3.0",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Iury.jpg",
+  "duvidosa": true,
+  "recorte": "recortes/VIT-lucas-arcanjo.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.57,
+   "rosto_px": 74,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "VIT-jamerson": {
+  "arquivo": "VIT-jamerson.jpg",
+  "pagina": "Natanael (futebolista, 2002)",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "Public domain",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Natanael_-_Brasileir%C3%A3o_S%C3%A9rie_A-_Bragantino_4_x_2_Coritiba_-_52151863841_(cropped).jpg",
+  "duvidosa": true,
+  "recorte": "recortes/VIT-jamerson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.41,
+   "rosto_px": 106,
+   "avisos": []
+  }
+ },
+ "CAP-felipinho": {
+  "arquivo": "CAP-felipinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-felipinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 75,
+   "avisos": []
+  }
+ },
+ "CAP-gaston-benavidez": {
+  "arquivo": "CAP-gaston-benavidez.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-gaston-benavidez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-kerwin-vargas": {
+  "arquivo": "CAP-kerwin-vargas.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-kerwin-vargas.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 65,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-kevin-viveros": {
+  "arquivo": "CAP-kevin-viveros.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-kevin-viveros.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 66,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-leozinho": {
+  "arquivo": "CAP-leozinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-leozinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-leo": {
+  "arquivo": "CAP-leo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-leo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 60,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-lucas-esquivel": {
+  "arquivo": "CAP-lucas-esquivel.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-lucas-esquivel.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 64,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-mendoza": {
+  "arquivo": "CAP-mendoza.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-mendoza.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 65,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-mycael": {
+  "arquivo": "CAP-mycael.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-mycael.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 72,
+   "avisos": []
+  }
+ },
+ "CAP-portilla": {
+  "arquivo": "CAP-portilla.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-portilla.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 72,
+   "avisos": []
+  }
+ },
+ "CAP-teran": {
+  "arquivo": "CAP-teran.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-teran.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.15,
+   "rosto_px": 61,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAP-zapelli": {
+  "arquivo": "CAP-zapelli.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAP-zapelli.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 57,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CAM-alan-minda": {
+  "arquivo": "CAM-alan-minda.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-alan-minda.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 78,
+   "avisos": []
+  }
+ },
+ "CAM-angelo-preciado": {
+  "arquivo": "CAM-angelo-preciado.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-angelo-preciado.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 75,
+   "avisos": []
+  }
+ },
+ "CAM-castano": {
+  "arquivo": "CAM-castano.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-castano.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 78,
+   "avisos": []
+  }
+ },
+ "CAM-gabriel-delfim": {
+  "arquivo": "CAM-gabriel-delfim.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-gabriel-delfim.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.22,
+   "rosto_px": 187,
+   "avisos": []
+  }
+ },
+ "CAM-leonardo": {
+  "arquivo": "CAM-leonardo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-leonardo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 83,
+   "avisos": []
+  }
+ },
+ "CAM-ruan": {
+  "arquivo": "CAM-ruan.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-ruan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 82,
+   "avisos": []
+  }
+ },
+ "CAM-tomas": {
+  "arquivo": "CAM-tomas.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-tomas.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 70,
+   "avisos": []
+  }
+ },
+ "BAH-erick-pulga": {
+  "arquivo": "BAH-erick-pulga.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-erick-pulga.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.09,
+   "rosto_px": 64,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-michel-araujo": {
+  "arquivo": "BAH-michel-araujo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-michel-araujo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 63,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-alejo": {
+  "arquivo": "BAH-alejo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-alejo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 68,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BAH-gomez": {
+  "arquivo": "BAH-gomez.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BAH-gomez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 203,
+   "avisos": []
+  }
+ },
+ "BOT-gabriel-batista": {
+  "arquivo": "BOT-gabriel-batista.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-gabriel-batista.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 211,
+   "avisos": []
+  }
+ },
+ "BOT-jordan-barrera": {
+  "arquivo": "BOT-jordan-barrera.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-jordan-barrera.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 61,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BOT-warleson": {
+  "arquivo": "BOT-warleson.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-warleson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.07,
+   "rosto_px": 74,
+   "avisos": []
+  }
+ },
+ "BOT-arthur": {
+  "arquivo": "BOT-arthur.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-arthur.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 72,
+   "avisos": []
+  }
+ },
+ "BOT-jose-kadir": {
+  "arquivo": "BOT-jose-kadir.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-jose-kadir.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 48,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BOT-kaio": {
+  "arquivo": "BOT-kaio.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-kaio.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 47,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "BOT-tiquinho": {
+  "arquivo": "BOT-tiquinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/BOT-tiquinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 85,
+   "avisos": []
+  }
+ },
+ "RBB-alix-vinicius": {
+  "arquivo": "RBB-alix-vinicius.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-alix-vinicius.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 62,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-eric-ramires": {
+  "arquivo": "RBB-eric-ramires.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-eric-ramires.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 53,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-henry-mosquera": {
+  "arquivo": "RBB-henry-mosquera.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-henry-mosquera.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.12,
+   "rosto_px": 65,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-isidro-pitta": {
+  "arquivo": "RBB-isidro-pitta.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-isidro-pitta.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 59,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-vinicinho": {
+  "arquivo": "RBB-vinicinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-vinicinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 46,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-eduardo": {
+  "arquivo": "RBB-eduardo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-eduardo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 58,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-guzman-rodriguez": {
+  "arquivo": "RBB-guzman-rodriguez.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-guzman-rodriguez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.38,
+   "rosto_px": 212,
+   "avisos": []
+  }
+ },
+ "RBB-j-capixaba": {
+  "arquivo": "RBB-j-capixaba.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-j-capixaba.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 60,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-sasha": {
+  "arquivo": "RBB-sasha.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-sasha.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 54,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "RBB-eduardo-santos": {
+  "arquivo": "RBB-eduardo-santos.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/RBB-eduardo-santos.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.35,
+   "rosto_px": 146,
+   "avisos": []
+  }
+ },
+ "RBB-eduardo-sasha": {
+  "arquivo": "RBB-eduardo-sasha.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/RBB-eduardo-sasha.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.35,
+   "rosto_px": 146,
+   "avisos": []
+  }
+ },
+ "RBB-juninho-capixaba": {
+  "arquivo": "RBB-juninho-capixaba.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/RBB-juninho-capixaba.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.3,
+   "rosto_px": 47,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CHA-dylan": {
+  "arquivo": "CHA-dylan.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-dylan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.1,
+   "rosto_px": 40,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CHA-edu-doma": {
+  "arquivo": "CHA-edu-doma.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-edu-doma.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 77,
+   "avisos": []
+  }
+ },
+ "CHA-gabriel": {
+  "arquivo": "CHA-gabriel.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-gabriel.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 66,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CHA-garcez": {
+  "arquivo": "CHA-garcez.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-garcez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 82,
+   "avisos": []
+  }
+ },
+ "CHA-r-thyere": {
+  "arquivo": "CHA-r-thyere.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-r-thyere.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 48,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CHA-robert": {
+  "arquivo": "CHA-robert.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CHA-robert.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 52,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CHA-dylan-borrero": {
+  "arquivo": "CHA-dylan-borrero.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/CHA-dylan-borrero.webp",
+  "qualidade": {
+   "frontal": false,
+   "avisos": [
+    "sem rosto detectado"
+   ]
+  }
+ },
+ "CHA-eduardo-doma": {
+  "arquivo": "CHA-eduardo-doma.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/CHA-eduardo-doma.webp",
+  "qualidade": {
+   "frontal": false,
+   "avisos": [
+    "sem rosto detectado"
+   ]
+  }
+ },
+ "CHA-gabriel-werner": {
+  "arquivo": "CHA-gabriel-werner.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/CHA-gabriel-werner.webp",
+  "qualidade": {
+   "frontal": false,
+   "avisos": [
+    "sem rosto detectado"
+   ]
+  }
+ },
+ "CHA-mauricio-garcez": {
+  "arquivo": "CHA-mauricio-garcez.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/CHA-mauricio-garcez.webp",
+  "qualidade": {
+   "frontal": false,
+   "avisos": [
+    "sem rosto detectado"
+   ]
+  }
+ },
+ "CHA-robert-santos": {
+  "arquivo": "CHA-robert-santos.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/CHA-robert-santos.webp",
+  "qualidade": {
+   "frontal": false,
+   "avisos": [
+    "sem rosto detectado"
+   ]
+  }
+ },
+ "COR-jesse-lingard": {
+  "arquivo": "COR-jesse-lingard.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-jesse-lingard.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 57,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-memphis-depay": {
+  "arquivo": "COR-memphis-depay.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-memphis-depay.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 109,
+   "avisos": []
+  }
+ },
+ "COR-zakaria": {
+  "arquivo": "COR-zakaria.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/COR-zakaria.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 52,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "COR-labyad": {
+  "arquivo": "COR-labyad.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/COR-labyad.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.1,
+   "rosto_px": 99,
+   "avisos": []
+  }
+ },
+ "COR-lingard": {
+  "arquivo": "COR-lingard.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/COR-lingard.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.19,
+   "rosto_px": 248,
+   "avisos": []
+  }
+ },
+ "COR-memphis": {
+  "arquivo": "COR-memphis.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/COR-memphis.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.41,
+   "rosto_px": 186,
+   "avisos": []
+  }
+ },
+ "CFC-lucas-ronier": {
+  "arquivo": "CFC-lucas-ronier.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-lucas-ronier.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 88,
+   "avisos": []
+  }
+ },
+ "CFC-sebastian-gomez": {
+  "arquivo": "CFC-sebastian-gomez.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-sebastian-gomez.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 204,
+   "avisos": []
+  }
+ },
+ "CFC-bustos": {
+  "arquivo": "CFC-bustos.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-bustos.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 90,
+   "avisos": []
+  }
+ },
+ "CFC-f-jonatan": {
+  "arquivo": "CFC-f-jonatan.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-f-jonatan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 84,
+   "avisos": []
+  }
+ },
+ "CFC-renato": {
+  "arquivo": "CFC-renato.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CFC-renato.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 89,
+   "avisos": []
+  }
+ },
+ "CFC-fabricio-bustos": {
+  "arquivo": "CFC-fabricio-bustos.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/CFC-fabricio-bustos.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.47,
+   "rosto_px": 284,
+   "avisos": []
+  }
+ },
+ "CFC-felipe-jonatan": {
+  "arquivo": "CFC-felipe-jonatan.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/CFC-felipe-jonatan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.43,
+   "rosto_px": 44,
+   "avisos": [
+    "rosto pequeno na foto original (pode ficar sem nitidez)"
+   ]
+  }
+ },
+ "CFC-renato-marques": {
+  "arquivo": "CFC-renato-marques.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/CFC-renato-marques.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.57,
+   "rosto_px": 290,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "CAM-vitao": {
+  "arquivo": "CAM-vitao.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CAM-vitao.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 147,
+   "avisos": []
+  }
+ },
+ "RBB-wallace-yan": {
+  "arquivo": "RBB-wallace-yan.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/RBB-wallace-yan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.08,
+   "rosto_px": 202,
+   "avisos": []
+  }
+ },
+ "CRU-arroyo": {
+  "arquivo": "CRU-arroyo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/CRU-arroyo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 78,
+   "avisos": []
+  }
+ },
+ "FLA-andrew": {
+  "arquivo": "FLA-andrew.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-andrew.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 221,
+   "avisos": []
+  }
+ },
+ "FLA-evertton-araujo": {
+  "arquivo": "FLA-evertton-araujo.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-evertton-araujo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 150,
+   "avisos": []
+  }
+ },
+ "FLA-rossi": {
+  "arquivo": "FLA-rossi.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-rossi.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 146,
+   "avisos": []
+  }
+ },
+ "FLA-erick-pulgar": {
+  "arquivo": "FLA-erick-pulgar.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-erick-pulgar.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.11,
+   "rosto_px": 157,
+   "avisos": []
+  }
+ },
+ "FLA-joao-victor": {
+  "arquivo": "FLA-joao-victor.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-joao-victor.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.04,
+   "rosto_px": 144,
+   "avisos": []
+  }
+ },
+ "FLA-lucas-paqueta": {
+  "arquivo": "FLA-lucas-paqueta.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLA-lucas-paqueta.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 83,
+   "avisos": []
+  }
+ },
+ "FLA-paqueta": {
+  "arquivo": "FLA-paqueta.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/FLA-paqueta.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.59,
+   "rosto_px": 148,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "FLA-pulgar": {
+  "arquivo": "FLA-pulgar.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/FLA-pulgar.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.84,
+   "rosto_px": 122,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "FLU-guga": {
+  "arquivo": "FLU-guga.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-guga.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 212,
+   "avisos": []
+  }
+ },
+ "FLU-julian-millan": {
+  "arquivo": "FLU-julian-millan.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-julian-millan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 214,
+   "avisos": []
+  }
+ },
+ "FLU-vitor-eudes": {
+  "arquivo": "FLU-vitor-eudes.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-vitor-eudes.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 108,
+   "avisos": []
+  }
+ },
+ "FLU-kevin-serna": {
+  "arquivo": "FLU-kevin-serna.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/FLU-kevin-serna.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 162,
+   "avisos": []
+  }
+ },
+ "FLU-serna": {
+  "arquivo": "FLU-serna.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/FLU-serna.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.12,
+   "rosto_px": 145,
+   "avisos": []
+  }
+ },
+ "GRE-enamorado": {
+  "arquivo": "GRE-enamorado.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-enamorado.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 175,
+   "avisos": []
+  }
+ },
+ "GRE-nardoni": {
+  "arquivo": "GRE-nardoni.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/GRE-nardoni.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 126,
+   "avisos": []
+  }
+ },
+ "INT-eliasson": {
+  "arquivo": "INT-eliasson.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-eliasson.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.13,
+   "rosto_px": 423,
+   "avisos": []
+  }
+ },
+ "INT-maripan": {
+  "arquivo": "INT-maripan.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-maripan.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 95,
+   "avisos": []
+  }
+ },
+ "INT-sergio-rochet": {
+  "arquivo": "INT-sergio-rochet.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/INT-sergio-rochet.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 172,
+   "avisos": []
+  }
+ },
+ "INT-rochet": {
+  "arquivo": "INT-rochet.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/INT-rochet.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 1.01,
+   "rosto_px": 110,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "MIR-jose-aldo": {
+  "arquivo": "MIR-jose-aldo.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-jose-aldo.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 87,
+   "avisos": []
+  }
+ },
+ "MIR-negueba": {
+  "arquivo": "MIR-negueba.webp",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/MIR-negueba.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 88,
+   "avisos": []
+  }
+ },
+ "REM-mayk": {
+  "arquivo": "REM-mayk.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-mayk.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 167,
+   "avisos": []
+  }
+ },
+ "REM-gabriel-taliari": {
+  "arquivo": "REM-gabriel-taliari.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-gabriel-taliari.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.03,
+   "rosto_px": 184,
+   "avisos": []
+  }
+ },
+ "REM-leonel-picco": {
+  "arquivo": "REM-leonel-picco.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-leonel-picco.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.06,
+   "rosto_px": 183,
+   "avisos": []
+  }
+ },
+ "REM-ze-welison": {
+  "arquivo": "REM-ze-welison.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/REM-ze-welison.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 100,
+   "avisos": []
+  }
+ },
+ "SAN-diogenes": {
+  "arquivo": "SAN-diogenes.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-diogenes.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.02,
+   "rosto_px": 75,
+   "avisos": []
+  }
+ },
+ "SAN-christian-oliva": {
+  "arquivo": "SAN-christian-oliva.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-christian-oliva.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.12,
+   "rosto_px": 127,
+   "avisos": []
+  }
+ },
+ "SAN-gustavinho": {
+  "arquivo": "SAN-gustavinho.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-gustavinho.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.09,
+   "rosto_px": 216,
+   "avisos": []
+  }
+ },
+ "SAN-caballero": {
+  "arquivo": "SAN-caballero.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-caballero.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.01,
+   "rosto_px": 177,
+   "avisos": []
+  }
+ },
+ "SAN-everton": {
+  "arquivo": "SAN-everton.jpg",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-everton.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.27,
+   "rosto_px": 179,
+   "avisos": []
+  }
+ },
+ "SAN-gabriel-barbosa": {
+  "arquivo": "SAN-gabriel-barbosa.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-gabriel-barbosa.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0,
+   "rosto_px": 179,
+   "avisos": []
+  }
+ },
+ "SAN-miguelito": {
+  "arquivo": "SAN-miguelito.png",
+  "manual": true,
+  "verificada": true,
+  "fonte": "fotos-jogadores",
+  "recorte": "recortes/SAN-miguelito.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 155,
+   "avisos": []
+  }
+ },
+ "SAN-everton-cebolinha": {
+  "arquivo": "SAN-everton-cebolinha.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/SAN-everton-cebolinha.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.37,
+   "rosto_px": 230,
+   "avisos": []
+  }
+ },
+ "SAN-gabigol": {
+  "arquivo": "SAN-gabigol.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/SAN-gabigol.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.05,
+   "rosto_px": 141,
+   "avisos": []
+  }
+ },
+ "SAN-gustavo-caballero": {
+  "arquivo": "SAN-gustavo-caballero.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/SAN-gustavo-caballero.webp",
+  "qualidade": {
+   "frontal": false,
+   "yaw": 0.62,
+   "rosto_px": 145,
+   "avisos": [
+    "rosto de lado (troque por uma foto de frente)"
+   ]
+  }
+ },
+ "SAN-miguel-terceros": {
+  "arquivo": "SAN-miguel-terceros.jpg",
+  "manual": true,
+  "verificada": true,
+  "recorte": "recortes/SAN-miguel-terceros.webp",
+  "qualidade": {
+   "frontal": true,
+   "yaw": 0.16,
+   "rosto_px": 188,
+   "avisos": []
+  }
+ }
+}

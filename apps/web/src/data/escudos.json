@@ -1,0 +1,82 @@
+{
+ "CHA": {
+  "arquivo": "CHA.svg",
+  "fonte": "Logo_Associação_Chapecoense_de_Futebol.svg"
+ },
+ "BOT": {
+  "arquivo": "BOT.svg",
+  "fonte": "Botafogo_de_Futebol_e_Regatas_logo.svg"
+ },
+ "CAP": {
+  "arquivo": "CAP.svg",
+  "fonte": "Athletico_Paranaense_(Logo_2019).svg"
+ },
+ "VAS": {
+  "arquivo": "VAS.svg",
+  "fonte": "EscudoDoVascoDaGama.svg"
+ },
+ "CAM": {
+  "arquivo": "CAM.svg",
+  "fonte": "Clube_Atlético_Mineiro_logo.svg"
+ },
+ "FLA": {
+  "arquivo": "FLA.svg",
+  "fonte": "Clube_de_Regatas_do_Flamengo_logo.svg"
+ },
+ "REM": {
+  "arquivo": "REM.svg",
+  "fonte": "Clube_do_Remo.svg"
+ },
+ "CFC": {
+  "arquivo": "CFC.svg",
+  "fonte": "Coritiba_Foot_Ball_Club_logo.svg"
+ },
+ "CRU": {
+  "arquivo": "CRU.svg",
+  "fonte": "Cruzeiro_Esporte_Clube_(logo).svg"
+ },
+ "BAH": {
+  "arquivo": "BAH.svg",
+  "fonte": "Esporte_Clube_Bahia_logo.svg"
+ },
+ "VIT": {
+  "arquivo": "VIT.svg",
+  "fonte": "Esporte_Clube_Vitória_(2024).svg"
+ },
+ "FLU": {
+  "arquivo": "FLU.svg",
+  "fonte": "Fluminense_Football_Club.svg"
+ },
+ "GRE": {
+  "arquivo": "GRE.svg",
+  "fonte": "Gremio_logo.svg"
+ },
+ "MIR": {
+  "arquivo": "MIR.png",
+  "fonte": "Mirassol_Futebol_Clube_logo_(3_stars).png"
+ },
+ "RBB": {
+  "arquivo": "RBB.png",
+  "fonte": "Red_Bull_Bragantino_-_Bragança_Paulista-SP.png"
+ },
+ "SAN": {
+  "arquivo": "SAN.png",
+  "fonte": "Santos_Futebol_Clube_logo_(with_stars_and_crown).png"
+ },
+ "PAL": {
+  "arquivo": "PAL.svg",
+  "fonte": "Sociedade_Esportiva_Palmeiras_logo_(1_red_star).svg"
+ },
+ "COR": {
+  "arquivo": "COR.png",
+  "fonte": "Corinthians_simbolo.png"
+ },
+ "INT": {
+  "arquivo": "INT.svg",
+  "fonte": "Sport_Club_Internacional_logo.svg"
+ },
+ "SAO": {
+  "arquivo": "SAO.svg",
+  "fonte": "São_Paulo_Futebol_Clube_logo_(2022).svg"
+ }
+}

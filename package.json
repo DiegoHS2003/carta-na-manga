@@ -1,0 +1,43 @@
+{
+  "name": "carta-na-manga",
+  "private": true,
+  "version": "0.3.0",
+  "description": "Carta na Manga — monte seu time com craques do Brasileirão, aposte numa lenda e dispute o título.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @cnm/web",
+    "build": "npm run build -w @cnm/web",
+    "preview": "npm run preview -w @cnm/web",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "e2e": "npm run e2e -w @cnm/web",
+    "typecheck": "tsc -p packages/engine && tsc -p apps/web --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "check": "npm run typecheck && npm run lint && npm run test && npm run build",
+    "fotos": "python3 ferramentas/recortar_fotos.py && node ferramentas/otimizar_fotos.mjs",
+    "deploy": "npm run check && npm run e2e && npm run deploy -w @cnm/web",
+    "fotos:preparar": "python3 ferramentas/importar_fotos.py --preparar",
+    "fotos:importar": "python3 ferramentas/importar_fotos.py && npm run fotos"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "@types/node": "^22.10.0",
+    "@vitest/coverage-v8": "^3.2.0",
+    "eslint": "^9.18.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "prettier": "^3.4.0",
+    "sharp": "^0.35.6",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.20.0",
+    "vitest": "^3.2.0"
+  },
+  "type": "module"
+}
