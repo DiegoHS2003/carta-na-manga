@@ -182,7 +182,8 @@ describe('store do jogo (integração com relógio simulado)', () => {
       expect(S().live!.minute).toBe(minute); // pausado
       act(() => S().skipGoal());
       if (!S().live!.goal) {
-        act(() => vi.advanceTimersByTime(1200));
+        // 3s cobre o intervalo automático (gol no minuto 45 vai direto pro intervalo)
+        act(() => vi.advanceTimersByTime(3000));
         expect(S().live!.minute).toBeGreaterThan(minute); // voltou a rodar
       }
       return;
